@@ -28,8 +28,6 @@ export const imagenes: Record<string, string> = {
   'about-bts-1': '/10.jpeg',
   'about-bts-2': '/15.jpeg',
   'about-bts-3': '/20.jpeg',
-  'hero-circuito': '/18.jpeg',
-  'hero-ritmo': '/9.jpeg',
 
   // Galería de producciones
   'gallery-1': '/13.jpeg',

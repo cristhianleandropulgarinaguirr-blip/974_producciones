@@ -23,12 +23,12 @@ export const HeroVideo: React.FC = () => {
       {/* Capa oscura: garantiza que las letras se lean sobre cualquier toma */}
       <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-[#07090D]" />
 
-      <div className="relative max-w-4xl mx-auto px-4 pt-28 pb-16 text-center space-y-6">
+      <div className="relative w-full min-w-0 max-w-4xl mx-auto px-4 pt-28 pb-16 text-center space-y-6">
         <img src={imagenes['logo-brand']} alt="Logo de 974 Producciones" className="h-16 sm:h-24 w-auto mx-auto" />
         <p className="font-montserrat text-sm sm:text-base font-semibold text-[#00D2FF]">
           Producción de videos musicales & fotografía profesional para artistas.
         </p>
-        <h1 className="font-bebas text-[13vw] sm:text-7xl lg:text-8xl leading-none text-white">
+        <h1 className="font-bebas text-[12vw] sm:text-7xl lg:text-8xl leading-none text-white">
           974<span className="text-[#00D2FF]">PRODUCC</span><span className="text-[#E5A93C]">IONES</span>
         </h1>
         <p className="font-poppins text-base sm:text-lg text-white max-w-3xl mx-auto leading-relaxed">
