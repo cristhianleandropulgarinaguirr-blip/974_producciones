@@ -12,7 +12,7 @@ export const GalleryPage: React.FC = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Breadcrumbs */}
-        <div className="flex items-center gap-2 text-xs font-mono text-[#5E6877] mb-6">
+        <div className="flex items-center gap-2 text-xs font-mono text-[#9AA4B2] mb-6">
           <Link to="/" className="hover:text-[#00D2FF] transition-colors">
             INICIO
           </Link>
@@ -34,7 +34,7 @@ export const GalleryPage: React.FC = () => {
             <h3 className="font-bebas text-2xl sm:text-3xl text-white tracking-wide">
               ¿TE GUSTA NUESTRA LÍNEA VISUAL?
             </h3>
-            <p className="font-poppins text-xs text-[#A0AAB8]">
+            <p className="font-poppins text-xs text-[#D5DBE5]">
               Ponte en contacto con nuestro lead director para agendar rodaje o revisar el equipo humano detrás de las cámaras.
             </p>
           </div>

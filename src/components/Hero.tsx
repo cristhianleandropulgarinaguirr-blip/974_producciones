@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Play, Film, Video, Palette, ArrowUpRight, MessageSquare, FileText, CheckCircle2 } from 'lucide-react';
+import { HeroVideo } from './HeroVideo';
 import { ImageSlotWrapper } from './ImageSlotWrapper';
 import { imagenes, videos } from '../config/imagenes';
 import { enlaceWhatsApp } from '../config/sitio';
@@ -21,64 +22,17 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp }) => {
   };
 
   return (
-    <section id="inicio" className="relative pt-24 sm:pt-32 pb-20 overflow-hidden">
+    <section id="inicio" className="relative pb-20 overflow-hidden">
+      <HeroVideo />
       {/* Container */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        {/* Main Hero Header */}
-        <div className="text-center max-w-4xl mx-auto space-y-6">
-          {/* LOGO OFICIAL 974 PRODUCCIONES AL INICIO DE LA PÁGINA */}
-          <div className="flex flex-col items-center justify-center pt-2 group">
-            <img
-              src={imagenes['logo-brand']}
-              alt="974 Producciones Logo Oficial"
-              className="h-20 sm:h-28 w-auto object-contain"
-            />
-          </div>
-
-          {/* Top Pill / Badge */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-mono tracking-widest text-[#00D2FF] uppercase shadow-lg">
-            <span className="w-2 h-2 rounded-full bg-[#00D2FF] animate-pulse" />
-            <span>BOGOTÁ • DIRECCIÓN CINEMATOGRÁFICA & MÚSICA</span>
-          </div>
-
-          {/* Hero Main Headline (Bebas Neue) */}
-          <h1 className="font-bebas text-5xl sm:text-7xl lg:text-8xl tracking-wider leading-[0.95] text-white uppercase select-none">
-            974 <span className="text-[#00D2FF] drop-shadow-[0_0_20px_rgba(0,210,255,0.6)]">PRODUCC</span>
-            <span className="text-[#E5A93C] drop-shadow-[0_0_20px_rgba(229,169,60,0.5)]">IONES</span>
-          </h1>
-
-          {/* Core Descriptive Text (Poppins) */}
-          <p className="font-poppins text-base sm:text-lg text-[#A0AAB8] max-w-3xl mx-auto leading-relaxed font-light">
-            Somos <span className="text-white font-medium">974</span>, una productora audiovisual colombiana dedicada a transformar la música en universos visuales memorables. No nos limitamos a realizar videoclips tradicionales; diseñamos la identidad visual completa de tu proyecto para elevar la percepción de tu talento y proyectarlo al mundo.
-          </p>
-
-          {/* CTAs (Century Gothic / Montserrat) */}
-          <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
-            <Link
-              to="/galeria"
-              className="px-7 py-3.5 rounded bg-[#00D2FF] hover:bg-[#47D6FF] text-[#0A0C10] font-gothic font-bold text-sm tracking-widest uppercase transition-all duration-200 flex items-center gap-2.5 shadow-[0_0_25px_rgba(0,210,255,0.45)] hover:shadow-[0_0_35px_rgba(0,210,255,0.7)]"
-            >
-              <Play className="w-4 h-4 fill-current" />
-              <span>EXPLORAR PROYECTOS</span>
-            </Link>
-
-            <Link
-              to="/contacto"
-              className="px-7 py-3.5 rounded bg-[#151922]/80 hover:bg-[#1C2230] text-[#E5A93C] border border-[#E5A93C]/50 hover:border-[#E5A93C] font-gothic font-bold text-sm tracking-widest uppercase transition-all duration-200 flex items-center gap-2.5 shadow-[0_0_20px_rgba(229,169,60,0.2)] hover:shadow-[0_0_30px_rgba(229,169,60,0.4)]"
-            >
-              <Film className="w-4 h-4" />
-              <span>COTIZAR PRODUCCIÓN</span>
-            </Link>
-          </div>
-        </div>
-
         {/* 4 Core Metrics / Technical Milestones */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mt-16 pt-10 border-t border-white/10 text-center">
           <div className="p-4 rounded-lg bg-white/[0.02] border border-white/5 backdrop-blur-sm">
             <div className="font-bebas text-3xl sm:text-4xl text-[#00D2FF] tracking-wider font-normal">
               EN CRECIMIENTO
             </div>
-            <div className="font-gothic text-[11px] sm:text-xs text-[#A0AAB8] tracking-widest uppercase mt-1">
+            <div className="font-gothic text-[11px] sm:text-xs text-[#D5DBE5] tracking-widest uppercase mt-1">
               PROYECTOS EN DESARROLLO
             </div>
           </div>
@@ -87,7 +41,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp }) => {
             <div className="font-bebas text-3xl sm:text-4xl text-[#E5A93C] tracking-wider font-normal">
               A MEDIDA
             </div>
-            <div className="font-gothic text-[11px] sm:text-xs text-[#A0AAB8] tracking-widest uppercase mt-1">
+            <div className="font-gothic text-[11px] sm:text-xs text-[#D5DBE5] tracking-widest uppercase mt-1">
               DIRECCIÓN VISUAL
             </div>
           </div>
@@ -96,7 +50,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp }) => {
             <div className="font-bebas text-3xl sm:text-4xl text-white tracking-wider font-normal">
               4K RAW
             </div>
-            <div className="font-gothic text-[11px] sm:text-xs text-[#A0AAB8] tracking-widest uppercase mt-1">
+            <div className="font-gothic text-[11px] sm:text-xs text-[#D5DBE5] tracking-widest uppercase mt-1">
               CINE ANAMÓRFICO
             </div>
           </div>
@@ -105,7 +59,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp }) => {
             <div className="font-bebas text-3xl sm:text-4xl text-[#00D2FF] tracking-wider font-normal">
               BOGOTÁ
             </div>
-            <div className="font-gothic text-[11px] sm:text-xs text-[#A0AAB8] tracking-widest uppercase mt-1">
+            <div className="font-gothic text-[11px] sm:text-xs text-[#D5DBE5] tracking-widest uppercase mt-1">
               BASE COLOMBIA
             </div>
           </div>
@@ -125,7 +79,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp }) => {
                 </h2>
               </div>
 
-              <p className="font-poppins text-sm text-[#A0AAB8] leading-relaxed">
+              <p className="font-poppins text-sm text-[#D5DBE5] leading-relaxed">
                 Cada toma es una declaración estética. Fusionamos la cinematografía independiente de calle con técnicas ópticas, etalonaje y un tratamiento sonoro pensado para la identidad de cada proyecto.
               </p>
 
@@ -141,7 +95,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp }) => {
                       DISPONIBLE SEGÚN PROYECTO
                     </span>
                   </div>
-                  <p className="text-xs text-[#A0AAB8] font-poppins">
+                  <p className="text-xs text-[#D5DBE5] font-poppins">
                     Cámaras de cine digital, ópticas anamórficas prime y equipo técnico de iluminación para sets y exteriores nocturnos.
                   </p>
                 </div>
@@ -156,7 +110,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp }) => {
                       DAVINCI STUDIO
                     </span>
                   </div>
-                  <p className="text-xs text-[#A0AAB8] font-poppins">
+                  <p className="text-xs text-[#D5DBE5] font-poppins">
                     Estilización cromática urbana, emulación de película 35mm y balance óptico adaptado a narrativa musical.
                   </p>
                 </div>
@@ -176,7 +130,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp }) => {
                     <div className="font-montserrat text-xs font-bold text-white group-hover:text-[#00D2FF] transition-colors">
                       SHOWREEL OFICIAL
                     </div>
-                    <div className="text-[11px] font-mono text-[#5E6877]">
+                    <div className="text-[11px] font-mono text-[#9AA4B2]">
                       Duración: 2m 40s • 4K DCI
                     </div>
                   </div>
@@ -223,14 +177,14 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp }) => {
                   <div className="p-5 space-y-2.5">
                     <div className="flex items-center justify-between text-[11px] font-mono text-[#00D2FF]">
                       <span>TRAP & HIP-HOP URBANO</span>
-                      <span className="text-[#A0AAB8]">Bogotá, DC</span>
+                      <span className="text-[#D5DBE5]">Bogotá, DC</span>
                     </div>
 
                     <h3 className="font-bebas text-2xl text-white tracking-wide group-hover:text-[#00D2FF] transition-colors">
                       CIRCUITO NOCTURNO
                     </h3>
 
-                    <p className="font-poppins text-xs text-[#A0AAB8] line-clamp-2 leading-relaxed">
+                    <p className="font-poppins text-xs text-[#D5DBE5] line-clamp-2 leading-relaxed">
                       Videoclip grabado íntegramente con lentes anamórficos nocturnos y post-producción con paletas de alto contraste en las calles de la capital.
                     </p>
                   </div>
@@ -277,14 +231,14 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp }) => {
                   <div className="p-5 space-y-2.5">
                     <div className="flex items-center justify-between text-[11px] font-mono text-[#E5A93C]">
                       <span>AFROBEAT • LIVE SESSION</span>
-                      <span className="text-[#A0AAB8]">Medellín • BOG</span>
+                      <span className="text-[#D5DBE5]">Medellín • BOG</span>
                     </div>
 
                     <h3 className="font-bebas text-2xl text-white tracking-wide group-hover:text-[#E5A93C] transition-colors">
                       RITMO & SOMBRA
                     </h3>
 
-                    <p className="font-poppins text-xs text-[#A0AAB8] line-clamp-2 leading-relaxed">
+                    <p className="font-poppins text-xs text-[#D5DBE5] line-clamp-2 leading-relaxed">
                       Sesión en vivo filmada en estudio multicámara con diseño lumínico envolvente y master de audio multicanal directo.
                     </p>
                   </div>
@@ -315,7 +269,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp }) => {
                 SHOWREEL Y REGISTRO DE SET
               </h2>
             </div>
-            <span className="text-xs font-mono text-[#5E6877]">REPRODUCCIÓN DIRECTA • MP4</span>
+            <span className="text-xs font-mono text-[#9AA4B2]">REPRODUCCIÓN DIRECTA • MP4</span>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {[videos.showreel, videos.cypher].map((video) => (
@@ -330,7 +284,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp }) => {
                   playsInline
                   aria-label={video.etiqueta}
                 />
-                <div className="px-4 py-3 text-xs font-mono text-[#A0AAB8] uppercase tracking-wider">
+                <div className="px-4 py-3 text-xs font-mono text-[#D5DBE5] uppercase tracking-wider">
                   {video.etiqueta}
                 </div>
               </div>
@@ -347,7 +301,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp }) => {
             <h3 className="font-bebas text-3xl sm:text-4xl text-white tracking-wide">
               TRANSFORMEMOS TU MÚSICA EN CINE
             </h3>
-            <p className="font-poppins text-xs sm:text-sm text-[#A0AAB8]">
+            <p className="font-poppins text-xs sm:text-sm text-[#D5DBE5]">
               Cuéntanos de qué trata tu canción o proyecto. Te respondemos con una propuesta visual y cronograma técnico en menos de 24 horas.
             </p>
           </div>
@@ -387,7 +341,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp }) => {
                 ? 'CIRCUITO NOCTURNO'
                 : 'RITMO & SOMBRA'}
             </h4>
-            <p className="font-poppins text-xs text-[#A0AAB8] leading-relaxed">
+            <p className="font-poppins text-xs text-[#D5DBE5] leading-relaxed">
               Producción cinematográfica rodada en Bogotá D.C. Equipos: Sony FX6 Cine, Red Komodo 6K y lentes anamórficos Atlas. Estructura lista para vincular tu archivo de video o mockup oficial.
             </p>
             <div className="pt-2 flex justify-center gap-3">

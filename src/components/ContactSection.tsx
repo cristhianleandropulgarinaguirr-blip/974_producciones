@@ -87,7 +87,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
           <h2 className="font-bebas text-5xl sm:text-6xl text-white tracking-wide">
             CONTACTO & <span className="text-[#00D2FF]">COTIZACIONES</span>
           </h2>
-          <p className="font-poppins text-xs sm:text-sm text-[#A0AAB8] mt-1 max-w-2xl">
+          <p className="font-poppins text-xs sm:text-sm text-[#D5DBE5] mt-1 max-w-2xl">
             Hablemos de tu próximo proyecto audiovisual. Desde videoclips underground hasta producciones cinematográficas.
           </p>
         </div>
@@ -120,13 +120,13 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                     <MapPin className="w-4 h-4" />
                   </div>
                   <div>
-                    <div className="text-[11px] font-mono text-[#5E6877] uppercase">
+                    <div className="text-[11px] font-mono text-[#9AA4B2] uppercase">
                       DIRECCIÓN CREATIVA
                     </div>
                     <div className="font-montserrat text-xs font-semibold text-white mt-0.5 leading-relaxed">
                       Bogotá, Colombia
                     </div>
-                    <div className="text-xs text-[#A0AAB8]">                    Atención presencial y en locación bajo coordinación previa</div>
+                    <div className="text-xs text-[#D5DBE5]">                    Atención presencial y en locación bajo coordinación previa</div>
                   </div>
                 </div>
 
@@ -136,13 +136,13 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                     <Phone className="w-4 h-4" />
                   </div>
                   <div>
-                    <div className="text-[11px] font-mono text-[#5E6877] uppercase">
+                    <div className="text-[11px] font-mono text-[#9AA4B2] uppercase">
                       TELÉFONO & WHATSAPP DIRECTO
                     </div>
                     <div className="font-montserrat text-xs font-semibold text-white mt-0.5">
                       Atención por WhatsApp
                     </div>
-                    <div className="text-xs text-[#A0AAB8]">                    Solicita el número de contacto al iniciar tu cotización</div>
+                    <div className="text-xs text-[#D5DBE5]">                    Solicita el número de contacto al iniciar tu cotización</div>
                   </div>
                 </div>
 
@@ -152,23 +152,23 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                     <Mail className="w-4 h-4" />
                   </div>
                   <div>
-                    <div className="text-[11px] font-mono text-[#5E6877] uppercase">
+                    <div className="text-[11px] font-mono text-[#9AA4B2] uppercase">
                       CORREO DE PRODUCCIÓN
                     </div>
                     <div className="font-montserrat text-xs font-semibold text-white mt-0.5">
                       Contacto digital disponible bajo solicitud
                     </div>
-                    <div className="text-xs text-[#A0AAB8]">                    Envíanos tu proyecto por el canal acordado</div>
+                    <div className="text-xs text-[#D5DBE5]">                    Envíanos tu proyecto por el canal acordado</div>
                   </div>
                 </div>
 
                 {/* Horarios */}
                 <div className="flex items-start gap-3.5">
-                  <div className="p-2 rounded-lg bg-white/5 text-[#A0AAB8] border border-white/10 mt-0.5 shrink-0">
+                  <div className="p-2 rounded-lg bg-white/5 text-[#D5DBE5] border border-white/10 mt-0.5 shrink-0">
                     <Clock className="w-4 h-4" />
                   </div>
                   <div>
-                    <div className="text-[11px] font-mono text-[#5E6877] uppercase">
+                    <div className="text-[11px] font-mono text-[#9AA4B2] uppercase">
                       DISPONIBILIDAD DE RODAJES
                     </div>
                     <div className="font-montserrat text-xs font-semibold text-white mt-0.5">
@@ -194,11 +194,11 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                 CAPITAL DEL RODAJE
               </h4>
 
-              <p className="font-poppins text-xs text-[#A0AAB8] leading-relaxed">
+              <p className="font-poppins text-xs text-[#D5DBE5] leading-relaxed">
                 Producción móvil y coordinación de equipos según las necesidades de cada proyecto.
               </p>
 
-              <div className="pt-2 flex items-center justify-between text-[11px] font-mono text-[#5E6877]">
+              <div className="pt-2 flex items-center justify-between text-[11px] font-mono text-[#9AA4B2]">
                 <span>ALTITUD: 2.640m</span>
                 <span className="text-[#00D2FF]">COLOMBIA CINE HUB</span>
               </div>
@@ -214,7 +214,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                   <MapPin className="w-4 h-4 text-[#00D2FF]" />
                   <span>BOGOTÁ STUDIO — CHAPINERO CENTRAL</span>
                 </div>
-                <div className="text-[10px] font-mono text-[#5E6877]">
+                <div className="text-[10px] font-mono text-[#9AA4B2]">
                   4.6534° N, 74.0560° W
                 </div>
               </div>
@@ -258,7 +258,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                   <h3 className="font-bebas text-3xl text-white tracking-wide">
                     ¡COTIZACIÓN RECIBIDA CON ÉXITO!
                   </h3>
-                  <p className="font-poppins text-xs sm:text-sm text-[#A0AAB8] max-w-md mx-auto leading-relaxed">
+                  <p className="font-poppins text-xs sm:text-sm text-[#D5DBE5] max-w-md mx-auto leading-relaxed">
                     Gracias <span className="text-white font-medium">{formData.fullName}</span>. Nuestro equipo de producción técnica revisará los detalles de tu proyecto y te responderá en menos de 24 horas.
                   </p>
                   <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -294,7 +294,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                     <h3 className="font-bebas text-2xl sm:text-3xl text-white tracking-wide">
                       CONTÁCTANOS
                     </h3>
-                    <span className="text-[10px] font-mono text-[#5E6877]">
+                    <span className="text-[10px] font-mono text-[#9AA4B2]">
                       * CAMPOS OBLIGATORIOS
                     </span>
                   </div>
@@ -394,7 +394,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                       <label className="block text-xs font-montserrat font-semibold text-white/90">
                         Detalles del proyecto & fechas estimadas
                       </label>
-                      <span className={`text-[10px] font-mono ${charCount > 450 ? 'text-[#E5A93C]' : 'text-[#5E6877]'}`}>
+                      <span className={`text-[10px] font-mono ${charCount > 450 ? 'text-[#E5A93C]' : 'text-[#9AA4B2]'}`}>
                         {charCount}/500
                       </span>
                     </div>
@@ -432,7 +432,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                 RESPUESTA INMEDIATA PARA SELLOS & MANAGEMENTS
               </span>
             </div>
-            <p className="font-poppins text-xs text-[#A0AAB8]">
+            <p className="font-poppins text-xs text-[#D5DBE5]">
               Llamada de preproducción técnica según agenda.
             </p>
           </div>

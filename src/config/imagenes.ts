@@ -42,6 +42,7 @@ export const imagenes: Record<string, string> = {
 
 // Videos (ya comprimidos). "poster" es la imagen que se ve antes de darle play.
 export const videos = {
+  portada: { src: '/portada.mp4', poster: '/portada.jpg' },
   showreel: { src: '/video1.mp4', poster: '/poster-video1.jpg', etiqueta: 'SHOWREEL OFICIAL 974' },
   cypher: { src: '/video2.mp4', poster: '/poster-video2.jpg', etiqueta: 'CYPHER 974' },
 };

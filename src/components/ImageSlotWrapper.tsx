@@ -49,7 +49,7 @@ export const ImageSlotWrapper: React.FC<ImageSlotWrapperProps> = ({
       ) : (
         // Si el espacio no tiene imagen asignada, se muestra este marcador
         <div className="absolute inset-0 flex flex-col items-center justify-center bg-gradient-to-b from-[#181C26] to-[#0D1017]">
-          <div className="px-3 py-1 rounded bg-[#0A0C10]/80 border border-white/15 text-xs text-[#A0AAB8] font-mono flex items-center gap-1.5 tracking-wider">
+          <div className="px-3 py-1 rounded bg-[#0A0C10]/80 border border-white/15 text-xs text-[#D5DBE5] font-mono flex items-center gap-1.5 tracking-wider">
             <Camera className="w-3.5 h-3.5 text-[#00D2FF]" />
             <span>{placeholderText}</span>
           </div>

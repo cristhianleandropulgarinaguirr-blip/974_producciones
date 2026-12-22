@@ -119,7 +119,7 @@ export const GallerySection: React.FC = () => {
             <h2 className="font-bebas text-5xl sm:text-6xl text-white tracking-wide">
               GALERÍA DE <span className="text-[#E5A93C]">PRODUCCIONES</span>
             </h2>
-            <p className="font-poppins text-xs sm:text-sm text-[#A0AAB8] mt-1 max-w-2xl">
+            <p className="font-poppins text-xs sm:text-sm text-[#D5DBE5] mt-1 max-w-2xl">
               Narrativas visuales sin concesiones. Una selección curada de nuestros proyectos de videoclips, dirección de arte, moda streetwear y sesiones underground en Bogotá.
             </p>
           </div>
@@ -132,7 +132,7 @@ export const GallerySection: React.FC = () => {
               className={`px-3 py-1.5 rounded-lg text-xs font-montserrat font-bold tracking-wider uppercase transition-all ${
                 selectedFilter === 'all'
                   ? 'bg-white text-black shadow-md'
-                  : 'bg-white/5 text-[#A0AAB8] hover:text-white border border-white/10'
+                  : 'bg-white/5 text-[#D5DBE5] hover:text-white border border-white/10'
               }`}
             >
               TODOS
@@ -143,7 +143,7 @@ export const GallerySection: React.FC = () => {
               className={`px-3 py-1.5 rounded-lg text-xs font-montserrat font-bold tracking-wider uppercase transition-all ${
                 selectedFilter === 'videoclips'
                   ? 'bg-[#00D2FF] text-black shadow-md'
-                  : 'bg-white/5 text-[#A0AAB8] hover:text-white border border-white/10'
+                  : 'bg-white/5 text-[#D5DBE5] hover:text-white border border-white/10'
               }`}
             >
               VIDEOCLIPS
@@ -154,7 +154,7 @@ export const GallerySection: React.FC = () => {
               className={`px-3 py-1.5 rounded-lg text-xs font-montserrat font-bold tracking-wider uppercase transition-all ${
                 selectedFilter === 'art-direction'
                   ? 'bg-[#E5A93C] text-black shadow-md'
-                  : 'bg-white/5 text-[#A0AAB8] hover:text-white border border-white/10'
+                  : 'bg-white/5 text-[#D5DBE5] hover:text-white border border-white/10'
               }`}
             >
               DIRECCIÓN DE ARTE
@@ -165,7 +165,7 @@ export const GallerySection: React.FC = () => {
               className={`px-3 py-1.5 rounded-lg text-xs font-montserrat font-bold tracking-wider uppercase transition-all ${
                 selectedFilter === 'artist-photo'
                   ? 'bg-[#00D2FF] text-black shadow-md'
-                  : 'bg-white/5 text-[#A0AAB8] hover:text-white border border-white/10'
+                  : 'bg-white/5 text-[#D5DBE5] hover:text-white border border-white/10'
               }`}
             >
               FOTOGRAFÍA DE ARTISTA
@@ -176,7 +176,7 @@ export const GallerySection: React.FC = () => {
               className={`px-3 py-1.5 rounded-lg text-xs font-montserrat font-bold tracking-wider uppercase transition-all ${
                 selectedFilter === 'merch'
                   ? 'bg-[#E5A93C] text-black shadow-md'
-                  : 'bg-white/5 text-[#A0AAB8] hover:text-white border border-white/10'
+                  : 'bg-white/5 text-[#D5DBE5] hover:text-white border border-white/10'
               }`}
             >
               STREETWEAR & MERCH
@@ -221,14 +221,14 @@ export const GallerySection: React.FC = () => {
                 <div className="p-5 space-y-2.5">
                   <div className="flex items-center justify-between text-[10px] font-mono">
                     <span className="text-[#00D2FF] uppercase">{project.categoryLabel}</span>
-                    <span className="text-[#5E6877]">{project.tagline}</span>
+                    <span className="text-[#9AA4B2]">{project.tagline}</span>
                   </div>
 
                   <h3 className="font-bebas text-2xl text-white tracking-wide group-hover:text-[#00D2FF] transition-colors">
                     {project.title}
                   </h3>
 
-                  <p className="font-poppins text-xs text-[#A0AAB8] line-clamp-2 leading-relaxed">
+                  <p className="font-poppins text-xs text-[#D5DBE5] line-clamp-2 leading-relaxed">
                     {project.description}
                   </p>
                 </div>
@@ -261,7 +261,7 @@ export const GallerySection: React.FC = () => {
             <div className="font-gothic text-xs text-white uppercase font-bold tracking-wider mt-1">
               PRODUCCIONES
             </div>
-            <div className="text-[11px] font-poppins text-[#5E6877] mt-0.5">
+            <div className="text-[11px] font-poppins text-[#9AA4B2] mt-0.5">
               Videoclips y comerciales rodados
             </div>
           </div>
@@ -273,7 +273,7 @@ export const GallerySection: React.FC = () => {
             <div className="font-gothic text-xs text-white uppercase font-bold tracking-wider mt-1">
               RESOLUCIÓN RAW
             </div>
-            <div className="text-[11px] font-poppins text-[#5E6877] mt-0.5">
+            <div className="text-[11px] font-poppins text-[#9AA4B2] mt-0.5">
               Flujos de color DaVinci Resolve
             </div>
           </div>
@@ -285,7 +285,7 @@ export const GallerySection: React.FC = () => {
             <div className="font-gothic text-xs text-white uppercase font-bold tracking-wider mt-1">
               AUDIENCIA
             </div>
-            <div className="text-[11px] font-poppins text-[#5E6877] mt-0.5">
+            <div className="text-[11px] font-poppins text-[#9AA4B2] mt-0.5">
               Construyendo comunidad proyecto a proyecto
             </div>
           </div>
@@ -297,7 +297,7 @@ export const GallerySection: React.FC = () => {
             <div className="font-gothic text-xs text-white uppercase font-bold tracking-wider mt-1">
               TRATO DIRECTO
             </div>
-            <div className="text-[11px] font-poppins text-[#5E6877] mt-0.5">
+            <div className="text-[11px] font-poppins text-[#9AA4B2] mt-0.5">
               Acompañamiento cercano en cada etapa
             </div>
           </div>
@@ -312,7 +312,7 @@ export const GallerySection: React.FC = () => {
             <h3 className="font-bebas text-3xl sm:text-4xl text-white tracking-wide">
               LLEVEMOS TU VISIÓN A LA PANTALLA GIGANTE
             </h3>
-            <p className="font-poppins text-xs text-[#A0AAB8]">
+            <p className="font-poppins text-xs text-[#D5DBE5]">
               Agenda una llamada con el equipo técnico de 974 Producciones y armamos un plan de rodaje en Bogotá o cualquier locación.
             </p>
           </div>
@@ -368,11 +368,11 @@ export const GallerySection: React.FC = () => {
               />
             </div>
 
-            <p className="font-poppins text-xs text-[#A0AAB8] leading-relaxed">
+            <p className="font-poppins text-xs text-[#D5DBE5] leading-relaxed">
               {selectedProjectModal.description}
             </p>
 
-            <div className="p-3 rounded bg-black/40 border border-white/5 text-xs font-mono text-[#5E6877] flex flex-col gap-1">
+            <div className="p-3 rounded bg-black/40 border border-white/5 text-xs font-mono text-[#9AA4B2] flex flex-col gap-1">
               <div>Locación: {selectedProjectModal.location} ({selectedProjectModal.tagline})</div>
               <div className="text-[#E5A93C]">Créditos: {selectedProjectModal.credits}</div>
             </div>

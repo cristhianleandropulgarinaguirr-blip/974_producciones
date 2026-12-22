@@ -12,7 +12,7 @@ export const AboutPage: React.FC = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Breadcrumbs Navigation */}
-        <div className="flex items-center gap-2 text-xs font-mono text-[#5E6877] mb-6">
+        <div className="flex items-center gap-2 text-xs font-mono text-[#9AA4B2] mb-6">
           <Link to="/" className="hover:text-[#00D2FF] transition-colors">
             INICIO
           </Link>
@@ -31,13 +31,13 @@ export const AboutPage: React.FC = () => {
             <h1 className="font-bebas text-5xl sm:text-6xl lg:text-7xl text-white tracking-wide">
               NOSOTROS / <span className="text-[#E5A93C]">974 PRODUCCIONES</span>
             </h1>
-            <p className="font-poppins text-xs sm:text-sm text-[#A0AAB8] mt-1 max-w-2xl">
+            <p className="font-poppins text-xs sm:text-sm text-[#D5DBE5] mt-1 max-w-2xl">
               Arquitectura visual independiente, narrativa de calle y rigor cinematográfico de alto impacto con base en Bogotá, Colombia.
             </p>
           </div>
 
           <div className="p-3 rounded-lg bg-[#151922]/80 border border-white/10 text-right shrink-0">
-            <div className="text-[10px] font-mono text-[#5E6877] uppercase tracking-wider">
+            <div className="text-[10px] font-mono text-[#9AA4B2] uppercase tracking-wider">
               LOCACIÓN CENTRAL
             </div>
             <div className="font-montserrat text-xs font-bold text-white uppercase">
@@ -70,7 +70,7 @@ export const AboutPage: React.FC = () => {
                         <span className="px-2 py-0.5 rounded bg-[#00D2FF]/20 text-[#00D2FF] text-[10px] font-mono font-bold tracking-wider uppercase border border-[#00D2FF]/30">
                           LEAD DIRECTOR | DOP
                         </span>
-                        <span className="text-[10px] font-mono text-[#A0AAB8]">
+                        <span className="text-[10px] font-mono text-[#D5DBE5]">
                           BOGOTÁ
                         </span>
                       </div>
@@ -86,7 +86,7 @@ export const AboutPage: React.FC = () => {
               </div>
 
               {/* Viewfinder Spec Bar */}
-              <div className="mt-3 px-3 py-2 rounded-lg bg-black/50 border border-white/5 flex items-center justify-between text-[11px] font-mono text-[#5E6877]">
+              <div className="mt-3 px-3 py-2 rounded-lg bg-black/50 border border-white/5 flex items-center justify-between text-[11px] font-mono text-[#9AA4B2]">
                 <span className="text-[#00D2FF]">FOCAL 35mm T2.0</span>
                 <span>SHUTTER 180°</span>
                 <span className="text-[#E5A93C]">CINE RAW</span>
@@ -100,7 +100,7 @@ export const AboutPage: React.FC = () => {
                   <Camera className="w-3.5 h-3.5" />
                   DETRÁS DE ESCENA (BTS)
                 </span>
-                <span className="text-[10px] font-mono text-[#5E6877]">
+                <span className="text-[10px] font-mono text-[#9AA4B2]">
                   EN SET • 2025
                 </span>
               </div>
@@ -143,11 +143,11 @@ export const AboutPage: React.FC = () => {
                 NO SOLO GRABAMOS; <span className="text-[#00D2FF]">CONSTRUIMOS UNIVERSOS</span>
               </h2>
 
-              <p className="font-poppins text-xs sm:text-sm text-[#A0AAB8] leading-relaxed">
+              <p className="font-poppins text-xs sm:text-sm text-[#D5DBE5] leading-relaxed">
                 En 974 Producciones entendemos que un videoclip no es un accesorio promocional pasajero: es el vehículo definitivo para forjar el mito del artista. Nos apasiona la textura cinematográfica, los contrastes lumínicos tajantes y la estética underground que desafía los estándares comerciales genéricos.
               </p>
 
-              <p className="font-poppins text-xs sm:text-sm text-[#A0AAB8] leading-relaxed">
+              <p className="font-poppins text-xs sm:text-sm text-[#D5DBE5] leading-relaxed">
                 Cada cuadro que capturamos en Bogotá o en cualquier locación del país es tratado con rigor óptico, paletas calibradas en DaVinci Resolve y un diseño de producción que fusiona el estilismo callejero con la disciplina de largometraje.
               </p>
             </div>
@@ -170,7 +170,7 @@ export const AboutPage: React.FC = () => {
                         <span>DIRECCIÓN DE ARTE</span>
                         <Palette className="w-3.5 h-3.5 text-[#00D2FF]" />
                       </h4>
-                      <p className="font-poppins text-xs text-[#A0AAB8] leading-relaxed">
+                      <p className="font-poppins text-xs text-[#D5DBE5] leading-relaxed">
                         Curaduría exhaustiva de vestuario, estilismo, utilería y ambientación. Creamos mundos coherentes donde cada elemento en cuadro comunica la personalidad y la era del artista.
                       </p>
                     </div>
@@ -188,7 +188,7 @@ export const AboutPage: React.FC = () => {
                         <span>LENGUAJE CINEMATOGRÁFICO</span>
                         <Clapperboard className="w-3.5 h-3.5 text-[#E5A93C]" />
                       </h4>
-                      <p className="font-poppins text-xs text-[#A0AAB8] leading-relaxed">
+                      <p className="font-poppins text-xs text-[#D5DBE5] leading-relaxed">
                         Lentes anamórficos, flares controlados, iluminación expresionista y encuadres con intención dramática. Convertimos locaciones cotidianas en escenas memorables de cine.
                       </p>
                     </div>
@@ -206,7 +206,7 @@ export const AboutPage: React.FC = () => {
                         <span>DESARROLLO DE PERSONAJES Y MUNDOS</span>
                         <Globe2 className="w-3.5 h-3.5 text-[#00D2FF]" />
                       </h4>
-                      <p className="font-poppins text-xs text-[#A0AAB8] leading-relaxed">
+                      <p className="font-poppins text-xs text-[#D5DBE5] leading-relaxed">
                         No grabamos poses vacías; construimos un alter ego sólido para el músico o colectivo, dotándolo de mística, narrativa y presencia en tarima o pantalla.
                       </p>
                     </div>
@@ -221,7 +221,7 @@ export const AboutPage: React.FC = () => {
                 <div className="w-10 h-10 rounded-full bg-[#E5A93C]/10 border border-[#E5A93C]/30 flex items-center justify-center text-[#E5A93C] shrink-0">
                   <Quote className="w-4 h-4" />
                 </div>
-                <div className="text-xs font-poppins italic text-[#A0AAB8]">
+                <div className="text-xs font-poppins italic text-[#D5DBE5]">
                   "La imagen no acompaña a la música; la corona y la vuelve eterna."
                   <span className="block not-italic font-mono text-[10px] text-[#E5A93C] mt-0.5">
                     — René Mahecha, Director Visual
@@ -245,7 +245,7 @@ export const AboutPage: React.FC = () => {
             <h3 className="font-bebas text-2xl sm:text-3xl text-white tracking-wide mt-0.5">
               EXPLORA NUESTROS SERVICIOS O CONTÁCTANOS
             </h3>
-            <p className="font-poppins text-xs text-[#A0AAB8] mt-1">
+            <p className="font-poppins text-xs text-[#D5DBE5] mt-1">
               Conoce el desglose técnico de cada categoría de rodaje o inicia una conversación directa para tu proyecto.
             </p>
           </div>

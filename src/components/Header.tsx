@@ -78,7 +78,7 @@ export const Header: React.FC = () => {
                 key={item.id}
                 to={item.path}
                 className={`font-montserrat text-xs tracking-[0.14em] uppercase font-semibold transition-all duration-200 neon-glow relative py-1 ${
-                  isActive ? 'text-[#00D2FF] neon-glow-active' : 'text-[#A0AAB8] hover:text-white'
+                  isActive ? 'text-[#00D2FF] neon-glow-active' : 'text-[#D5DBE5] hover:text-white'
                 }`}
               >
                 {item.label}
@@ -96,7 +96,7 @@ export const Header: React.FC = () => {
             href={REDES.instagram}
             target="_blank"
             rel="noopener noreferrer"
-            className="p-2 rounded-full text-[#A0AAB8] hover:text-[#00D2FF] hover:bg-white/5 transition-colors"
+            className="p-2 rounded-full text-[#D5DBE5] hover:text-[#00D2FF] hover:bg-white/5 transition-colors"
             aria-label="Instagram de 974 Producciones"
           >
             <Instagram className="w-4 h-4" />
@@ -105,7 +105,7 @@ export const Header: React.FC = () => {
             href={REDES.facebook}
             target="_blank"
             rel="noopener noreferrer"
-            className="p-2 rounded-full text-[#A0AAB8] hover:text-[#00D2FF] hover:bg-white/5 transition-colors"
+            className="p-2 rounded-full text-[#D5DBE5] hover:text-[#00D2FF] hover:bg-white/5 transition-colors"
             aria-label="Facebook de 974 Producciones"
           >
             <Facebook className="w-4 h-4" />
@@ -142,7 +142,7 @@ export const Header: React.FC = () => {
                   to={item.path}
                   onClick={() => setMobileMenuOpen(false)}
                   className={`font-montserrat text-sm tracking-[0.14em] uppercase font-semibold py-2 border-b border-white/5 transition-colors ${
-                    isActive ? 'text-[#00D2FF]' : 'text-[#A0AAB8] hover:text-white'
+                    isActive ? 'text-[#00D2FF]' : 'text-[#D5DBE5] hover:text-white'
                   }`}
                 >
                   {item.label}
@@ -157,7 +157,7 @@ export const Header: React.FC = () => {
                 href={REDES.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-full bg-white/5 text-[#A0AAB8] hover:text-[#00D2FF]"
+                className="p-2 rounded-full bg-white/5 text-[#D5DBE5] hover:text-[#00D2FF]"
                 aria-label="Instagram"
               >
                 <Instagram className="w-4 h-4" />
@@ -166,7 +166,7 @@ export const Header: React.FC = () => {
                 href={REDES.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-full bg-white/5 text-[#A0AAB8] hover:text-[#00D2FF]"
+                className="p-2 rounded-full bg-white/5 text-[#D5DBE5] hover:text-[#00D2FF]"
                 aria-label="Facebook"
               >
                 <Facebook className="w-4 h-4" />

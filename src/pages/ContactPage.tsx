@@ -17,7 +17,7 @@ export const ContactPage: React.FC = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Breadcrumbs */}
-        <div className="flex items-center gap-2 text-xs font-mono text-[#5E6877] mb-6">
+        <div className="flex items-center gap-2 text-xs font-mono text-[#9AA4B2] mb-6">
           <Link to="/" className="hover:text-[#00D2FF] transition-colors">
             INICIO
           </Link>
@@ -39,7 +39,7 @@ export const ContactPage: React.FC = () => {
             <h3 className="font-bebas text-2xl sm:text-3xl text-white tracking-wide">
               SIGUE EL DÍA A DÍA EN NUESTRO SET
             </h3>
-            <p className="font-poppins text-xs text-[#A0AAB8]">
+            <p className="font-poppins text-xs text-[#D5DBE5]">
               Publicamos adelantos exclusivos de rodajes, color grading y lanzamientos en Bogotá.
             </p>
           </div>

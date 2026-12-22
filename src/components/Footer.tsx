@@ -9,7 +9,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-[#07090D] border-t border-white/10 text-[#A0AAB8] pt-16 pb-12 relative z-10">
+    <footer className="bg-[#07090D] border-t border-white/10 text-[#D5DBE5] pt-16 pb-12 relative z-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         {/* Top Footer Row */}
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-white/10">
@@ -19,7 +19,7 @@ export const Footer: React.FC = () => {
                 974 <span className="text-[#00D2FF]">PRODUCCIONES</span>
               </span>
             </Link>
-            <p className="font-poppins text-xs text-[#5E6877] leading-relaxed">
+            <p className="font-poppins text-xs text-[#9AA4B2] leading-relaxed">
               Productora audiovisual y cinematográfica independiente con base en Bogotá, Colombia. Dirección de arte, videoclips y universos visuales con carácter.
             </p>
           </div>
@@ -85,13 +85,13 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#5E6877]">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#9AA4B2]">
           <div>
             © {new Date().getFullYear()} 974 Producciones. Todos los derechos reservados. Bogotá, Colombia.
           </div>
 
           <div className="flex items-center gap-6">
-            <span className="text-[11px] text-[#A0AAB8]">
+            <span className="text-[11px] text-[#D5DBE5]">
               CINE • AUDIOVISUAL • POST-PRODUCCIÓN • FOTOGRAFÍA
             </span>
 

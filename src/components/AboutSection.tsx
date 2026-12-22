@@ -21,13 +21,13 @@ export const AboutSection: React.FC = () => {
             <h2 className="font-bebas text-5xl sm:text-6xl text-white tracking-wide">
               NOSOTROS / <span className="text-[#E5A93C]">974</span>
             </h2>
-            <p className="font-poppins text-xs sm:text-sm text-[#A0AAB8] mt-1 max-w-xl">
+            <p className="font-poppins text-xs sm:text-sm text-[#D5DBE5] mt-1 max-w-xl">
               Arquitectura visual independiente, narrativa de calle y rigor cinematográfico de alto impacto.
             </p>
           </div>
 
           <div className="p-3 rounded-lg bg-[#151922]/80 border border-white/10 text-right shrink-0">
-            <div className="text-[10px] font-mono text-[#5E6877] uppercase tracking-wider">
+            <div className="text-[10px] font-mono text-[#9AA4B2] uppercase tracking-wider">
               LOCACIÓN CENTRAL
             </div>
             <div className="font-montserrat text-xs font-bold text-white uppercase">
@@ -81,7 +81,7 @@ export const AboutSection: React.FC = () => {
                 <p className="font-poppins text-xs text-[#E2E2E8] italic pl-6 leading-relaxed">
                   “Cada plano es una declaración estética; cada corte, un pulso de emoción.”
                 </p>
-                <div className="mt-2.5 pt-2 border-t border-white/5 flex items-center justify-between text-[10px] font-mono text-[#5E6877]">
+                <div className="mt-2.5 pt-2 border-t border-white/5 flex items-center justify-between text-[10px] font-mono text-[#9AA4B2]">
                   <span>FIRMA DE AUTOR • 974</span>
                   <span className="text-[#E5A93C]">DIRECCIÓN A/V</span>
                 </div>
@@ -115,7 +115,7 @@ export const AboutSection: React.FC = () => {
                   <Sparkles className="w-4 h-4 text-[#E5A93C]" />
                   <span>NUESTROS PILARES CREATIVOS</span>
                 </h4>
-                <span className="text-[10px] font-mono text-[#5E6877]">01 — 03 CORE SPECS</span>
+                <span className="text-[10px] font-mono text-[#9AA4B2]">01 — 03 CORE SPECS</span>
               </div>
 
               {/* Pilar 01 */}
@@ -130,7 +130,7 @@ export const AboutSection: React.FC = () => {
                     </h5>
                     <Palette className="w-4 h-4 text-[#00D2FF]/60" />
                   </div>
-                  <p className="font-poppins text-xs text-[#A0AAB8] mt-1 leading-relaxed">
+                  <p className="font-poppins text-xs text-[#D5DBE5] mt-1 leading-relaxed">
                     Conceptos visuales únicos y personalizados que le otorgan a cada lanzamiento una identidad gráfica inconfundible. Paletas cromáticas narrativas y diseño escenográfico adaptado al artista.
                   </p>
                 </div>
@@ -148,7 +148,7 @@ export const AboutSection: React.FC = () => {
                     </h5>
                     <Clapperboard className="w-4 h-4 text-[#E5A93C]/60" />
                   </div>
-                  <p className="font-poppins text-xs text-[#A0AAB8] mt-1 leading-relaxed">
+                  <p className="font-poppins text-xs text-[#D5DBE5] mt-1 leading-relaxed">
                     Cuidado impecable en la fotografía, la iluminación, la composición y el movimiento de cámara para darle un acabado de nivel de cine a tu música. Óptica anamórfica y etalonaje de color profesional.
                   </p>
                 </div>
@@ -166,7 +166,7 @@ export const AboutSection: React.FC = () => {
                     </h5>
                     <Globe2 className="w-4 h-4 text-[#00D2FF]/60" />
                   </div>
-                  <p className="font-poppins text-xs text-[#A0AAB8] mt-1 leading-relaxed">
+                  <p className="font-poppins text-xs text-[#D5DBE5] mt-1 leading-relaxed">
                     Creación de atmósferas, personajes y situaciones narrativas que enganchan al espectador y hacen que tu propuesta sea imposible de olvidar. Estética underground con coherencia conceptual.
                   </p>
                 </div>
@@ -180,13 +180,13 @@ export const AboutSection: React.FC = () => {
                   974
                 </div>
                 <div>
-                  <div className="text-[10px] font-mono text-[#5E6877] uppercase tracking-wider">
+                  <div className="text-[10px] font-mono text-[#9AA4B2] uppercase tracking-wider">
                     SELLO DE CALIDAD A/V
                   </div>
                   <div className="font-montserrat text-sm font-bold text-white uppercase">
                     974 CREATIVE CREW
                   </div>
-                  <p className="text-xs text-[#A0AAB8] font-poppins">
+                  <p className="text-xs text-[#D5DBE5] font-poppins">
                     Producción técnica sin concesiones. Desde el guion técnico hasta el master final.
                   </p>
                 </div>
@@ -214,7 +214,7 @@ export const AboutSection: React.FC = () => {
                 EN EL SET DE RODAJE
               </h3>
             </div>
-            <p className="text-xs font-poppins text-[#A0AAB8] max-w-md">
+            <p className="text-xs font-poppins text-[#D5DBE5] max-w-md">
               Capturas reales del proceso de rodaje nocturno, etalonaje y óptica anamórfica en Bogotá.
             </p>
           </div>
@@ -299,7 +299,7 @@ export const AboutSection: React.FC = () => {
           <h3 className="font-bebas text-3xl sm:text-5xl text-white tracking-wide max-w-2xl mx-auto">
             CONSTRUYAMOS TU PRÓXIMO <span className="text-[#00D2FF]">UNIVERSO VISUAL</span>
           </h3>
-          <p className="font-poppins text-xs sm:text-sm text-[#A0AAB8] max-w-xl mx-auto">
+          <p className="font-poppins text-xs sm:text-sm text-[#D5DBE5] max-w-xl mx-auto">
             Cuéntanos el concepto de tu lanzamiento musical o producción audiovisual y llevemos tu música al lenguaje de la pantalla grande.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-3">

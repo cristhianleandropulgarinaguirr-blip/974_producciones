@@ -25,12 +25,12 @@ export const HomePage: React.FC = () => {
             <h2 className="font-bebas text-4xl sm:text-5xl text-white tracking-wide">
               UNIVERSO <span className="text-[#00D2FF]">AUDIOVISUAL</span>
             </h2>
-            <p className="font-poppins text-xs sm:text-sm text-[#A0AAB8] mt-1 max-w-xl">
+            <p className="font-poppins text-xs sm:text-sm text-[#D5DBE5] mt-1 max-w-xl">
               Navega a través de cada una de nuestras áreas especializadas y descubre cómo construimos proyectos cinematográficos con identidad propia.
             </p>
           </div>
 
-          <div className="hidden sm:flex items-center gap-2 text-xs font-mono text-[#5E6877]">
+          <div className="hidden sm:flex items-center gap-2 text-xs font-mono text-[#9AA4B2]">
             <span>SECCIONES INDEPENDIENTES</span>
             <span className="text-[#E5A93C]">• 4 PÁGINAS</span>
           </div>
@@ -45,7 +45,7 @@ export const HomePage: React.FC = () => {
                 <div className="p-3 rounded-xl bg-[#00D2FF]/10 text-[#00D2FF] border border-[#00D2FF]/20 group-hover:scale-110 transition-transform">
                   <Users className="w-6 h-6" />
                 </div>
-                <span className="text-[10px] font-mono text-[#5E6877] uppercase tracking-wider">
+                <span className="text-[10px] font-mono text-[#9AA4B2] uppercase tracking-wider">
                   01 // CREW
                 </span>
               </div>
@@ -54,7 +54,7 @@ export const HomePage: React.FC = () => {
                 <h3 className="font-bebas text-2xl sm:text-3xl text-white tracking-wide group-hover:text-[#00D2FF] transition-colors">
                   QUIÉNES SOMOS
                 </h3>
-                <p className="font-poppins text-xs text-[#A0AAB8] mt-2 leading-relaxed">
+                <p className="font-poppins text-xs text-[#D5DBE5] mt-2 leading-relaxed">
                   Conoce el manifiesto de 974, la dirección de arte y el perfil del fotógrafo principal y lead director René Mahecha con visor técnico anamórfico.
                 </p>
               </div>
@@ -78,7 +78,7 @@ export const HomePage: React.FC = () => {
                 <div className="p-3 rounded-xl bg-[#E5A93C]/10 text-[#E5A93C] border border-[#E5A93C]/20 group-hover:scale-110 transition-transform">
                   <Film className="w-6 h-6" />
                 </div>
-                <span className="text-[10px] font-mono text-[#5E6877] uppercase tracking-wider">
+                <span className="text-[10px] font-mono text-[#9AA4B2] uppercase tracking-wider">
                   02 // CATÁLOGO
                 </span>
               </div>
@@ -87,7 +87,7 @@ export const HomePage: React.FC = () => {
                 <h3 className="font-bebas text-2xl sm:text-3xl text-white tracking-wide group-hover:text-[#E5A93C] transition-colors">
                   SERVICIOS
                 </h3>
-                <p className="font-poppins text-xs text-[#A0AAB8] mt-2 leading-relaxed">
+                <p className="font-poppins text-xs text-[#D5DBE5] mt-2 leading-relaxed">
                   Desglose por Categorías A, B, C y D: videoclips musicales, dirección creativa, fotografía e-commerce y contenido estratégico para redes.
                 </p>
               </div>
@@ -111,7 +111,7 @@ export const HomePage: React.FC = () => {
                 <div className="p-3 rounded-xl bg-[#00D2FF]/10 text-[#00D2FF] border border-[#00D2FF]/20 group-hover:scale-110 transition-transform">
                   <Camera className="w-6 h-6" />
                 </div>
-                <span className="text-[10px] font-mono text-[#5E6877] uppercase tracking-wider">
+                <span className="text-[10px] font-mono text-[#9AA4B2] uppercase tracking-wider">
                   03 // PORTAFOLIO
                 </span>
               </div>
@@ -120,7 +120,7 @@ export const HomePage: React.FC = () => {
                 <h3 className="font-bebas text-2xl sm:text-3xl text-white tracking-wide group-hover:text-[#00D2FF] transition-colors">
                   GALERÍA OFICIAL
                 </h3>
-                <p className="font-poppins text-xs text-[#A0AAB8] mt-2 leading-relaxed">
+                <p className="font-poppins text-xs text-[#D5DBE5] mt-2 leading-relaxed">
                   Portafolio curado de producciones, rodajes nocturnos en Bogotá, dirección de fotografía y fichas técnicas interactivas de cada rodaje.
                 </p>
               </div>
@@ -144,7 +144,7 @@ export const HomePage: React.FC = () => {
                 <div className="p-3 rounded-xl bg-[#E5A93C]/10 text-[#E5A93C] border border-[#E5A93C]/20 group-hover:scale-110 transition-transform">
                   <Mail className="w-6 h-6" />
                 </div>
-                <span className="text-[10px] font-mono text-[#5E6877] uppercase tracking-wider">
+                <span className="text-[10px] font-mono text-[#9AA4B2] uppercase tracking-wider">
                   04 // COTIZAR
                 </span>
               </div>
@@ -153,7 +153,7 @@ export const HomePage: React.FC = () => {
                 <h3 className="font-bebas text-2xl sm:text-3xl text-white tracking-wide group-hover:text-[#E5A93C] transition-colors">
                   CONTACTO & BOGOTÁ
                 </h3>
-                <p className="font-poppins text-xs text-[#A0AAB8] mt-2 leading-relaxed">
+                <p className="font-poppins text-xs text-[#D5DBE5] mt-2 leading-relaxed">
                   Oficina en Chapinero, radar geográfico, cotizador técnico detallado y respuesta inmediata para sellos, artistas y productores.
                 </p>
               </div>
@@ -186,7 +186,7 @@ export const HomePage: React.FC = () => {
               <h3 className="font-bebas text-2xl sm:text-3xl text-white tracking-wide mt-0.5">
                 CADA SECCIÓN ES UN CAPÍTULO INDEPENDIENTE
               </h3>
-              <p className="font-poppins text-xs text-[#A0AAB8] max-w-xl mt-1 leading-relaxed">
+              <p className="font-poppins text-xs text-[#D5DBE5] max-w-xl mt-1 leading-relaxed">
                 Revisa cada página a profundidad para conocer nuestra metodología de rodaje, desglose presupuestal, fichas de cámara y canales directos.
               </p>
             </div>

@@ -12,6 +12,7 @@
     font-family: var(--font-poppins);
     background-color: #0A0C10;
     color: #E2E2E8;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
     overflow-x: hidden;
   }
 }
@@ -108,3 +109,6 @@
 .animate-fadeIn {
   animation: fadeIn 0.2s ease-out forwards;
 }
+
+/* Sin sombra en botones de fondo claro */
+[class*="bg-[#00D2FF]"], [class*="bg-[#E5A93C]"] { text-shadow: none; }

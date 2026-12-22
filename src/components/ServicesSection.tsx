@@ -19,7 +19,7 @@ export const ServicesSection: React.FC = () => {
             NUESTROS <span className="text-[#00D2FF]">SERVICIOS</span>
           </h2>
 
-          <p className="font-poppins text-sm sm:text-base text-[#A0AAB8] font-light">
+          <p className="font-poppins text-sm sm:text-base text-[#D5DBE5] font-light">
             Soluciones audiovisuales integrales desde la concepción conceptual hasta el máster final en 4K.
           </p>
 
@@ -31,7 +31,7 @@ export const ServicesSection: React.FC = () => {
               className={`px-3.5 py-1.5 rounded-full text-xs font-montserrat font-bold tracking-wider uppercase transition-all ${
                 activeCategoryTab === 'all'
                   ? 'bg-white text-black shadow-[0_0_15px_rgba(255,255,255,0.4)]'
-                  : 'bg-white/5 text-[#A0AAB8] hover:text-white border border-white/10'
+                  : 'bg-white/5 text-[#D5DBE5] hover:text-white border border-white/10'
               }`}
             >
               TODAS LAS CATEGORÍAS
@@ -42,7 +42,7 @@ export const ServicesSection: React.FC = () => {
               className={`px-3.5 py-1.5 rounded-full text-xs font-montserrat font-bold tracking-wider uppercase transition-all ${
                 activeCategoryTab === 'A'
                   ? 'bg-[#00D2FF] text-black shadow-[0_0_15px_rgba(0,210,255,0.4)]'
-                  : 'bg-white/5 text-[#A0AAB8] hover:text-white border border-white/10'
+                  : 'bg-white/5 text-[#D5DBE5] hover:text-white border border-white/10'
               }`}
             >
               CAT. A: PRODUCCIÓN A/V
@@ -53,7 +53,7 @@ export const ServicesSection: React.FC = () => {
               className={`px-3.5 py-1.5 rounded-full text-xs font-montserrat font-bold tracking-wider uppercase transition-all ${
                 activeCategoryTab === 'B'
                   ? 'bg-[#E5A93C] text-black shadow-[0_0_15px_rgba(229,169,60,0.4)]'
-                  : 'bg-white/5 text-[#A0AAB8] hover:text-white border border-white/10'
+                  : 'bg-white/5 text-[#D5DBE5] hover:text-white border border-white/10'
               }`}
             >
               CAT. B: DIRECCIÓN CREATIVA
@@ -64,7 +64,7 @@ export const ServicesSection: React.FC = () => {
               className={`px-3.5 py-1.5 rounded-full text-xs font-montserrat font-bold tracking-wider uppercase transition-all ${
                 activeCategoryTab === 'C'
                   ? 'bg-[#00D2FF] text-black shadow-[0_0_15px_rgba(0,210,255,0.4)]'
-                  : 'bg-white/5 text-[#A0AAB8] hover:text-white border border-white/10'
+                  : 'bg-white/5 text-[#D5DBE5] hover:text-white border border-white/10'
               }`}
             >
               CAT. C: E-COMMERCE & MERCH
@@ -75,7 +75,7 @@ export const ServicesSection: React.FC = () => {
               className={`px-3.5 py-1.5 rounded-full text-xs font-montserrat font-bold tracking-wider uppercase transition-all ${
                 activeCategoryTab === 'D'
                   ? 'bg-[#E5A93C] text-black shadow-[0_0_15px_rgba(229,169,60,0.4)]'
-                  : 'bg-white/5 text-[#A0AAB8] hover:text-white border border-white/10'
+                  : 'bg-white/5 text-[#D5DBE5] hover:text-white border border-white/10'
               }`}
             >
               CAT. D: ESTRATEGIA DIGITAL
@@ -104,7 +104,7 @@ export const ServicesSection: React.FC = () => {
                       </h3>
                     </div>
                   </div>
-                  <span className="font-mono text-xs text-[#5E6877] px-2 py-1 rounded bg-black/40 border border-white/5">
+                  <span className="font-mono text-xs text-[#9AA4B2] px-2 py-1 rounded bg-black/40 border border-white/5">
                     01
                   </span>
                 </div>
@@ -136,7 +136,7 @@ export const ServicesSection: React.FC = () => {
                       <Check className="w-4 h-4 text-[#00D2FF] shrink-0" />
                       <span>VIDEOCLIPS MUSICALES</span>
                     </div>
-                    <p className="font-poppins text-xs text-[#A0AAB8] pl-6 leading-relaxed">
+                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
                       Desarrollo integral de videos musicales con narrativa propia, lenguaje cinematográfico y altos estándares artísticos.
                     </p>
                   </div>
@@ -146,7 +146,7 @@ export const ServicesSection: React.FC = () => {
                       <Check className="w-4 h-4 text-[#00D2FF] shrink-0" />
                       <span>COBERTURA AUDIOVISUAL</span>
                     </div>
-                    <p className="font-poppins text-xs text-[#A0AAB8] pl-6 leading-relaxed">
+                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
                       Registro profesional en video y fotografía de presentaciones en vivo, sesiones en estudio, rodajes tras bambalinas (behind the scenes) y eventos.
                     </p>
                   </div>
@@ -154,13 +154,13 @@ export const ServicesSection: React.FC = () => {
 
                 {/* Badges */}
                 <div className="flex flex-wrap gap-2 pt-1">
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#A0AAB8]">
+                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
                     Master 4K DCI
                   </span>
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#A0AAB8]">
+                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
                     Grabación Multicámara
                   </span>
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#A0AAB8]">
+                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
                     Sesiones de Estudio Acústico
                   </span>
                 </div>
@@ -168,7 +168,7 @@ export const ServicesSection: React.FC = () => {
 
               {/* Bottom CTA */}
               <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                <span className="text-xs font-mono text-[#5E6877]">FULL FILM WORKFLOW</span>
+                <span className="text-xs font-mono text-[#9AA4B2]">FULL FILM WORKFLOW</span>
                 <a
                   href="#contacto"
                   className="text-xs font-montserrat font-bold text-[#00D2FF] hover:underline flex items-center gap-1.5"
@@ -199,7 +199,7 @@ export const ServicesSection: React.FC = () => {
                       </h3>
                     </div>
                   </div>
-                  <span className="font-mono text-xs text-[#5E6877] px-2 py-1 rounded bg-black/40 border border-white/5">
+                  <span className="font-mono text-xs text-[#9AA4B2] px-2 py-1 rounded bg-black/40 border border-white/5">
                     02
                   </span>
                 </div>
@@ -231,7 +231,7 @@ export const ServicesSection: React.FC = () => {
                       <Check className="w-4 h-4 text-[#E5A93C] shrink-0" />
                       <span>DIRECCIÓN CREATIVA</span>
                     </div>
-                    <p className="font-poppins text-xs text-[#A0AAB8] pl-6 leading-relaxed">
+                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
                       Conceptualización y supervisión del universo estético de tu lanzamiento o era musical.
                     </p>
                   </div>
@@ -241,7 +241,7 @@ export const ServicesSection: React.FC = () => {
                       <Check className="w-4 h-4 text-[#E5A93C] shrink-0" />
                       <span>DESARROLLO VISUAL DE ARTISTAS</span>
                     </div>
-                    <p className="font-poppins text-xs text-[#A0AAB8] pl-6 leading-relaxed">
+                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
                       Definición de estilismo, propuesta de personajes y atmósfera gráfica para consolidar tu propuesta artística.
                     </p>
                   </div>
@@ -251,7 +251,7 @@ export const ServicesSection: React.FC = () => {
                       <Check className="w-4 h-4 text-[#E5A93C] shrink-0" />
                       <span>FOTOGRAFÍA ARTÍSTICA</span>
                     </div>
-                    <p className="font-poppins text-xs text-[#A0AAB8] pl-6 leading-relaxed">
+                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
                       Sesiones fotográficas conceptuales para portadas de sencillos/álbumes, prensa y material editorial.
                     </p>
                   </div>
@@ -259,10 +259,10 @@ export const ServicesSection: React.FC = () => {
 
                 {/* Badges */}
                 <div className="flex flex-wrap gap-2 pt-1">
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#A0AAB8]">
+                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
                     Portadas de Álbum y EP
                   </span>
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#A0AAB8]">
+                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
                     Identidad Visual 360°
                   </span>
                 </div>
@@ -270,7 +270,7 @@ export const ServicesSection: React.FC = () => {
 
               {/* Bottom CTA */}
               <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                <span className="text-xs font-mono text-[#5E6877]">BRAND UNIVERSE</span>
+                <span className="text-xs font-mono text-[#9AA4B2]">BRAND UNIVERSE</span>
                 <a
                   href="#contacto"
                   className="text-xs font-montserrat font-bold text-[#E5A93C] hover:underline flex items-center gap-1.5"
@@ -301,7 +301,7 @@ export const ServicesSection: React.FC = () => {
                       </h3>
                     </div>
                   </div>
-                  <span className="font-mono text-xs text-[#5E6877] px-2 py-1 rounded bg-black/40 border border-white/5">
+                  <span className="font-mono text-xs text-[#9AA4B2] px-2 py-1 rounded bg-black/40 border border-white/5">
                     03
                   </span>
                 </div>
@@ -333,7 +333,7 @@ export const ServicesSection: React.FC = () => {
                       <Check className="w-4 h-4 text-[#00D2FF] shrink-0" />
                       <span>FOTOGRAFÍA E-COMMERCE & MERCHANDISING</span>
                     </div>
-                    <p className="font-poppins text-xs text-[#A0AAB8] pl-6 leading-relaxed">
+                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
                       Captura profesional de alta calidad para tiendas virtuales, catálogos y plataformas e-commerce (ropa, vinilos, CD, accesorios y productos oficiales de la marca o del artista) con iluminación y encuadres enfocados en la conversión y la identidad visual.
                     </p>
                   </div>
@@ -341,13 +341,13 @@ export const ServicesSection: React.FC = () => {
 
                 {/* Badges */}
                 <div className="flex flex-wrap gap-2 pt-1">
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#A0AAB8]">
+                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
                     Lookbooks Urbanos
                   </span>
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#A0AAB8]">
+                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
                     Campañas de Indumentaria
                   </span>
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#A0AAB8]">
+                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
                     Medium Format Stills
                   </span>
                 </div>
@@ -355,7 +355,7 @@ export const ServicesSection: React.FC = () => {
 
               {/* Bottom CTA */}
               <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                <span className="text-xs font-mono text-[#5E6877]">CONVERSION & STYLE</span>
+                <span className="text-xs font-mono text-[#9AA4B2]">CONVERSION & STYLE</span>
                 <a
                   href="#contacto"
                   className="text-xs font-montserrat font-bold text-[#00D2FF] hover:underline flex items-center gap-1.5"
@@ -386,7 +386,7 @@ export const ServicesSection: React.FC = () => {
                       </h3>
                     </div>
                   </div>
-                  <span className="font-mono text-xs text-[#5E6877] px-2 py-1 rounded bg-black/40 border border-white/5">
+                  <span className="font-mono text-xs text-[#9AA4B2] px-2 py-1 rounded bg-black/40 border border-white/5">
                     04
                   </span>
                 </div>
@@ -418,7 +418,7 @@ export const ServicesSection: React.FC = () => {
                       <Check className="w-4 h-4 text-[#E5A93C] shrink-0" />
                       <span>TEASERS Y AVANCES</span>
                     </div>
-                    <p className="font-poppins text-xs text-[#A0AAB8] pl-6 leading-relaxed">
+                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
                       Piezas cortas diseñadas para generar expectativa (hype) previa al estreno de un sencillo o proyecto audiovisual.
                     </p>
                   </div>
@@ -428,7 +428,7 @@ export const ServicesSection: React.FC = () => {
                       <Check className="w-4 h-4 text-[#E5A93C] shrink-0" />
                       <span>CONTENIDO PARA REDES SOCIALES</span>
                     </div>
-                    <p className="font-poppins text-xs text-[#A0AAB8] pl-6 leading-relaxed">
+                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
                       Captura y edición de videos optimizados en formato vertical (Reels, TikTok, Shorts) para maximizar el alcance en plataformas digitales.
                     </p>
                   </div>
@@ -438,7 +438,7 @@ export const ServicesSection: React.FC = () => {
                       <Check className="w-4 h-4 text-[#E5A93C] shrink-0" />
                       <span>PRESS KIT ELECTRÓNICO (EPK)</span>
                     </div>
-                    <p className="font-poppins text-xs text-[#A0AAB8] pl-6 leading-relaxed">
+                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
                       Dossier audiovisual y fotográfico profesional para presentar tu proyecto a medios de comunicación, sellos discográficos, curadores y festivales.
                     </p>
                   </div>
@@ -446,10 +446,10 @@ export const ServicesSection: React.FC = () => {
 
                 {/* Badges */}
                 <div className="flex flex-wrap gap-2 pt-1">
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#A0AAB8]">
+                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
                     Campañas Pre-Save & Singles
                   </span>
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#A0AAB8]">
+                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
                     Multiplatform Deploy
                   </span>
                 </div>
@@ -457,7 +457,7 @@ export const ServicesSection: React.FC = () => {
 
               {/* Bottom CTA */}
               <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                <span className="text-xs font-mono text-[#5E6877]">HYPE CAMPAIGNS</span>
+                <span className="text-xs font-mono text-[#9AA4B2]">HYPE CAMPAIGNS</span>
                 <a
                   href="#contacto"
                   className="text-xs font-montserrat font-bold text-[#E5A93C] hover:underline flex items-center gap-1.5"
@@ -486,23 +486,23 @@ export const ServicesSection: React.FC = () => {
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 flex-1 lg:max-w-3xl">
               <div className="p-3 rounded-lg bg-black/40 border border-white/5 text-center">
                 <div className="font-mono text-xs font-bold text-white">RED KOMODO</div>
-                <div className="text-[10px] font-mono text-[#5E6877]">6K RAW CINE</div>
+                <div className="text-[10px] font-mono text-[#9AA4B2]">6K RAW CINE</div>
               </div>
               <div className="p-3 rounded-lg bg-black/40 border border-white/5 text-center">
                 <div className="font-mono text-xs font-bold text-white">SONY FX6</div>
-                <div className="text-[10px] font-mono text-[#5E6877]">4K 120P DCI</div>
+                <div className="text-[10px] font-mono text-[#9AA4B2]">4K 120P DCI</div>
               </div>
               <div className="p-3 rounded-lg bg-black/40 border border-white/5 text-center">
                 <div className="font-mono text-xs font-bold text-white">ATLAS ANAMORPHIC</div>
-                <div className="text-[10px] font-mono text-[#5E6877]">ORION 2X</div>
+                <div className="text-[10px] font-mono text-[#9AA4B2]">ORION 2X</div>
               </div>
               <div className="p-3 rounded-lg bg-black/40 border border-white/5 text-center">
                 <div className="font-mono text-xs font-bold text-white">APUTURE LIGHTING</div>
-                <div className="text-[10px] font-mono text-[#5E6877]">RGBWW PRO</div>
+                <div className="text-[10px] font-mono text-[#9AA4B2]">RGBWW PRO</div>
               </div>
               <div className="p-3 rounded-lg bg-black/40 border border-white/5 text-center col-span-2 sm:col-span-1">
                 <div className="font-mono text-xs font-bold text-[#E5A93C]">DAVINCI RESOLVE</div>
-                <div className="text-[10px] font-mono text-[#5E6877]">STUDIO SUITE</div>
+                <div className="text-[10px] font-mono text-[#9AA4B2]">STUDIO SUITE</div>
               </div>
             </div>
           </div>
