@@ -11,12 +11,12 @@ src/
   config/
     imagenes.ts         ← QUÉ FOTO VA EN CADA LUGAR (aquí se cambian las fotos)
     sitio.ts            ← WhatsApp, redes sociales y envío del formulario
-  pages/                ← las 5 páginas (Inicio, Quiénes somos, Servicios, Galería, Contacto)
+  pages/                ← las 4 páginas (Inicio, Quiénes somos, Servicios, Contacto)
   components/           ← piezas reutilizables (menú, pie de página, secciones…)
   App.tsx               ← define qué página se muestra en cada dirección
   index.css             ← estilos globales
 index.html              ← título, descripción (SEO) y fuentes
-vercel.json             ← regla para que /contacto, /galeria… funcionen al recargar
+vercel.json             ← regla para que /contacto, /servicios… funcionen al recargar
 ```
 
 ## Comandos

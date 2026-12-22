@@ -10,7 +10,6 @@ import { ScrollToTop } from './components/ScrollToTop';
 import { HomePage } from './pages/HomePage';
 import { AboutPage } from './pages/AboutPage';
 import { ServicesPage } from './pages/ServicesPage';
-import { GalleryPage } from './pages/GalleryPage';
 import { ContactPage } from './pages/ContactPage';
 
 export default function App() {
@@ -29,7 +28,7 @@ export default function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/quienes-somos" element={<AboutPage />} />
             <Route path="/servicios" element={<ServicesPage />} />
-            <Route path="/galeria" element={<GalleryPage />} />
+            <Route path="/galeria" element={<Navigate to="/servicios" replace />} />
             <Route path="/contacto" element={<ContactPage />} />
             {/* Cualquier dirección que no exista vuelve al inicio */}
             <Route path="*" element={<Navigate to="/" replace />} />

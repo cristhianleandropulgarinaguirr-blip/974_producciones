@@ -1,532 +1,164 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { Link } from 'react-router-dom';
-import { Film, Sparkles, ShoppingBag, Share2, Check, ArrowRight, Layers, Cpu, CheckCircle2 } from 'lucide-react';
-import { ImageSlotWrapper } from './ImageSlotWrapper';
+import { servicios } from '../config/servicios';
+import { imagenes } from '../config/imagenes';
+
+type Servicio = (typeof servicios)[number];
 
 export const ServicesSection: React.FC = () => {
-  const [activeCategoryTab, setActiveCategoryTab] = useState<'all' | 'A' | 'B' | 'C' | 'D'>('all');
+  const [abierto, setAbierto] = useState<Servicio | null>(null);
+
+  // Con la ficha abierta: Esc la cierra y el fondo no se desplaza
+  useEffect(() => {
+    if (!abierto) return;
+    const tecla = (e: KeyboardEvent) => e.key === 'Escape' && setAbierto(null);
+    window.addEventListener('keydown', tecla);
+    document.body.style.overflow = 'hidden';
+    return () => {
+      window.removeEventListener('keydown', tecla);
+      document.body.style.overflow = '';
+    };
+  }, [abierto]);
 
   return (
-    <section id="servicios" className="py-20 relative overflow-hidden border-t border-white/10">
+    <section id="servicios" className="pb-20 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#00D2FF]/10 text-[#00D2FF] border border-[#00D2FF]/20 text-xs font-mono tracking-widest uppercase">
-            <span>PORTAFOLIO DE PRODUCCIÓN INTEGRAL</span>
-          </div>
-
-          <h2 className="font-bebas text-5xl sm:text-6xl text-white tracking-wide">
-            NUESTROS <span className="text-[#00D2FF]">SERVICIOS</span>
-          </h2>
-
-          <p className="font-poppins text-sm sm:text-base text-[#D5DBE5] font-light">
-            Soluciones audiovisuales integrales desde la concepción conceptual hasta el máster final en 4K.
+        <header className="mb-12 pb-6 border-b border-white/10 max-w-2xl space-y-3">
+          <h1 className="font-bebas text-5xl sm:text-6xl text-white tracking-wide">
+            974<span className="text-[#E5A93C]">SERVICIOS</span>
+          </h1>
+          <p className="font-poppins text-sm text-[#D5DBE5] leading-relaxed">
+            974 Videos musicales & fotografía para artistas; soluciones audiovisuales para artistas musicales que creen e invierten en su propio talento.
           </p>
+        </header>
 
-          {/* Quick Filter Pill Tabs */}
-          <div className="flex flex-wrap items-center justify-center gap-2 pt-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {servicios.map((s) => (
             <button
+              key={s.id}
               type="button"
-              onClick={() => setActiveCategoryTab('all')}
-              className={`px-3.5 py-1.5 rounded-full text-xs font-montserrat font-bold tracking-wider uppercase transition-all ${
-                activeCategoryTab === 'all'
-                  ? 'bg-white text-black shadow-[0_0_15px_rgba(255,255,255,0.4)]'
-                  : 'bg-white/5 text-[#D5DBE5] hover:text-white border border-white/10'
-              }`}
+              onClick={() => setAbierto(s)}
+              className="text-left rounded-xl overflow-hidden bg-[#151922]/90 border border-white/10 hover:border-[#00D2FF]/60 transition-colors flex flex-col"
             >
-              TODAS LAS CATEGORÍAS
+              <img src={imagenes[s.id]} alt="" loading="lazy" className={`w-full aspect-video ${s.id === 'servicio-2' ? 'object-contain bg-white' : 'object-cover'}`} />
+              <span className="p-5 flex-1 block space-y-2">
+                <span className="block font-bebas text-2xl text-white tracking-wide leading-tight">{s.titulo}</span>
+                <span className="font-poppins text-xs text-[#D5DBE5] line-clamp-2 leading-relaxed">{s.descripcion}</span>
+              </span>
+              <span className="px-5 py-3 border-t border-white/10 bg-black/30 flex justify-between text-xs">
+                <span className="font-mono text-[#E5A93C]">974Producciones</span>
+                <span className="font-montserrat font-bold text-[#00D2FF]">Ver ficha</span>
+              </span>
             </button>
-            <button
-              type="button"
-              onClick={() => setActiveCategoryTab('A')}
-              className={`px-3.5 py-1.5 rounded-full text-xs font-montserrat font-bold tracking-wider uppercase transition-all ${
-                activeCategoryTab === 'A'
-                  ? 'bg-[#00D2FF] text-black shadow-[0_0_15px_rgba(0,210,255,0.4)]'
-                  : 'bg-white/5 text-[#D5DBE5] hover:text-white border border-white/10'
-              }`}
-            >
-              CAT. A: PRODUCCIÓN A/V
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveCategoryTab('B')}
-              className={`px-3.5 py-1.5 rounded-full text-xs font-montserrat font-bold tracking-wider uppercase transition-all ${
-                activeCategoryTab === 'B'
-                  ? 'bg-[#E5A93C] text-black shadow-[0_0_15px_rgba(229,169,60,0.4)]'
-                  : 'bg-white/5 text-[#D5DBE5] hover:text-white border border-white/10'
-              }`}
-            >
-              CAT. B: DIRECCIÓN CREATIVA
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveCategoryTab('C')}
-              className={`px-3.5 py-1.5 rounded-full text-xs font-montserrat font-bold tracking-wider uppercase transition-all ${
-                activeCategoryTab === 'C'
-                  ? 'bg-[#00D2FF] text-black shadow-[0_0_15px_rgba(0,210,255,0.4)]'
-                  : 'bg-white/5 text-[#D5DBE5] hover:text-white border border-white/10'
-              }`}
-            >
-              CAT. C: E-COMMERCE & MERCH
-            </button>
-            <button
-              type="button"
-              onClick={() => setActiveCategoryTab('D')}
-              className={`px-3.5 py-1.5 rounded-full text-xs font-montserrat font-bold tracking-wider uppercase transition-all ${
-                activeCategoryTab === 'D'
-                  ? 'bg-[#E5A93C] text-black shadow-[0_0_15px_rgba(229,169,60,0.4)]'
-                  : 'bg-white/5 text-[#D5DBE5] hover:text-white border border-white/10'
-              }`}
-            >
-              CAT. D: ESTRATEGIA DIGITAL
-            </button>
+          ))}
+        </div>
+
+        {/* High Impact Statistics Banner (from Image 7) */}
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-16 pt-12 border-t border-white/10 text-center">
+          <div className="p-5 rounded-xl bg-[#131720] border border-white/5">
+            <div className="font-bebas text-2xl sm:text-4xl text-[#00D2FF] tracking-wider">
+              40
+            </div>
+            <div className="font-gothic text-xs text-white uppercase font-bold tracking-wider mt-1">
+              PRODUCCIONES
+            </div>
+            <div className="text-[11px] font-poppins text-[#9AA4B2] mt-0.5">
+              Videos musicales y sesiones fotográficas profesionales.
+            </div>
           </div>
-        </div>
 
-        {/* 4 Interactive Service Category Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {/* CATEGORÍA A: Producción Audiovisual Principal */}
-          {(activeCategoryTab === 'all' || activeCategoryTab === 'A') && (
-            <div className="rounded-2xl bg-[#131720]/90 border border-white/10 hover:border-[#00D2FF]/50 transition-all duration-300 p-6 sm:p-8 flex flex-col justify-between shadow-xl group">
-              <div className="space-y-6">
-                {/* Header info */}
-                <div className="flex items-start justify-between">
-                  <div className="flex items-center gap-3">
-                    <div className="p-3 rounded-xl bg-[#00D2FF]/10 text-[#00D2FF] border border-[#00D2FF]/30 group-hover:scale-105 transition-transform">
-                      <Film className="w-6 h-6" />
-                    </div>
-                    <div>
-                      <div className="text-[11px] font-mono text-[#00D2FF] uppercase tracking-wider font-semibold">
-                        CATEGORÍA A • PILAR CORE
-                      </div>
-                      <h3 className="font-bebas text-3xl text-white tracking-wide">
-                        PRODUCCIÓN AUDIOVISUAL PRINCIPAL
-                      </h3>
-                    </div>
-                  </div>
-                  <span className="font-mono text-xs text-[#9AA4B2] px-2 py-1 rounded bg-black/40 border border-white/5">
-                    01
-                  </span>
-                </div>
-
-                {/* Mockup wrapper slot */}
-                <div className="relative rounded-xl overflow-hidden bg-black/50 border border-white/10">
-                  <ImageSlotWrapper
-                    slotId="service-a"
-                    title="Mockup Cat. A: Producción Audiovisual"
-                    aspectRatio="aspect-video"
-                    placeholderText="img"
-                    showViewfinderMarks={true}
-                    viewfinderTopLeft="4K DCI • CINE RAW"
-                    viewfinderTopRight="CÁMARA FX6"
-                    customOverlay={
-                      <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-black/90 to-transparent">
-                        <span className="text-[10px] font-mono text-[#00D2FF] uppercase">
-                          MOCKUP • RODAJE & SET VIDEOCLIP
-                        </span>
-                      </div>
-                    }
-                  />
-                </div>
-
-                {/* Exact Services List */}
-                <div className="space-y-4 pt-2">
-                  <div className="p-3.5 rounded-lg bg-black/30 border border-white/5 space-y-1.5">
-                    <div className="flex items-center gap-2 text-white font-gothic font-bold text-sm tracking-wide">
-                      <Check className="w-4 h-4 text-[#00D2FF] shrink-0" />
-                      <span>VIDEOCLIPS MUSICALES</span>
-                    </div>
-                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
-                      Desarrollo integral de videos musicales con narrativa propia, lenguaje cinematográfico y altos estándares artísticos.
-                    </p>
-                  </div>
-
-                  <div className="p-3.5 rounded-lg bg-black/30 border border-white/5 space-y-1.5">
-                    <div className="flex items-center gap-2 text-white font-gothic font-bold text-sm tracking-wide">
-                      <Check className="w-4 h-4 text-[#00D2FF] shrink-0" />
-                      <span>COBERTURA AUDIOVISUAL</span>
-                    </div>
-                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
-                      Registro profesional en video y fotografía de presentaciones en vivo, sesiones en estudio, rodajes tras bambalinas (behind the scenes) y eventos.
-                    </p>
-                  </div>
-                </div>
-
-                {/* Badges */}
-                <div className="flex flex-wrap gap-2 pt-1">
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
-                    Master 4K DCI
-                  </span>
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
-                    Grabación Multicámara
-                  </span>
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
-                    Sesiones de Estudio Acústico
-                  </span>
-                </div>
-              </div>
-
-              {/* Bottom CTA */}
-              <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                <span className="text-xs font-mono text-[#9AA4B2]">FULL FILM WORKFLOW</span>
-                <a
-                  href="#contacto"
-                  className="text-xs font-montserrat font-bold text-[#00D2FF] hover:underline flex items-center gap-1.5"
-                >
-                  <span>COTIZAR CATEGORÍA A</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </a>
-              </div>
+          <div className="p-5 rounded-xl bg-[#131720] border border-white/5">
+            <div className="font-bebas text-2xl sm:text-4xl text-[#E5A93C] tracking-wider">
+              FULL HD / 4K
             </div>
-          )}
-
-          {/* CATEGORÍA B: Dirección Creativa y Desarrollo de Marca */}
-          {(activeCategoryTab === 'all' || activeCategoryTab === 'B') && (
-            <div className="rounded-2xl bg-[#131720]/90 border border-white/10 hover:border-[#E5A93C]/50 transition-all duration-300 p-6 sm:p-8 flex flex-col justify-between shadow-xl group">
-              <div className="space-y-6">
-                {/* Header info */}
-                <div className="flex items-start justify-between">
-                  <div className="flex items-center gap-3">
-                    <div className="p-3 rounded-xl bg-[#E5A93C]/10 text-[#E5A93C] border border-[#E5A93C]/30 group-hover:scale-105 transition-transform">
-                      <Sparkles className="w-6 h-6" />
-                    </div>
-                    <div>
-                      <div className="text-[11px] font-mono text-[#E5A93C] uppercase tracking-wider font-semibold">
-                        CATEGORÍA B • ESTRATÉGICO
-                      </div>
-                      <h3 className="font-bebas text-3xl text-white tracking-wide">
-                        DIRECCIÓN CREATIVA Y DESARROLLO DE MARCA
-                      </h3>
-                    </div>
-                  </div>
-                  <span className="font-mono text-xs text-[#9AA4B2] px-2 py-1 rounded bg-black/40 border border-white/5">
-                    02
-                  </span>
-                </div>
-
-                {/* Mockup wrapper slot */}
-                <div className="relative rounded-xl overflow-hidden bg-black/50 border border-white/10">
-                  <ImageSlotWrapper
-                    slotId="service-b"
-                    title="Mockup Cat. B: Dirección Creativa & Marca"
-                    aspectRatio="aspect-video"
-                    placeholderText="img"
-                    showViewfinderMarks={true}
-                    viewfinderTopLeft="MOODBOARD 360°"
-                    viewfinderTopRight="ART CONCEPT"
-                    customOverlay={
-                      <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-black/90 to-transparent">
-                        <span className="text-[10px] font-mono text-[#E5A93C] uppercase">
-                          MOCKUP • PORTADA ÁLBUM & BRANDING
-                        </span>
-                      </div>
-                    }
-                  />
-                </div>
-
-                {/* Exact Services List */}
-                <div className="space-y-4 pt-2">
-                  <div className="p-3.5 rounded-lg bg-black/30 border border-white/5 space-y-1.5">
-                    <div className="flex items-center gap-2 text-white font-gothic font-bold text-sm tracking-wide">
-                      <Check className="w-4 h-4 text-[#E5A93C] shrink-0" />
-                      <span>DIRECCIÓN CREATIVA</span>
-                    </div>
-                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
-                      Conceptualización y supervisión del universo estético de tu lanzamiento o era musical.
-                    </p>
-                  </div>
-
-                  <div className="p-3.5 rounded-lg bg-black/30 border border-white/5 space-y-1.5">
-                    <div className="flex items-center gap-2 text-white font-gothic font-bold text-sm tracking-wide">
-                      <Check className="w-4 h-4 text-[#E5A93C] shrink-0" />
-                      <span>DESARROLLO VISUAL DE ARTISTAS</span>
-                    </div>
-                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
-                      Definición de estilismo, propuesta de personajes y atmósfera gráfica para consolidar tu propuesta artística.
-                    </p>
-                  </div>
-
-                  <div className="p-3.5 rounded-lg bg-black/30 border border-white/5 space-y-1.5">
-                    <div className="flex items-center gap-2 text-white font-gothic font-bold text-sm tracking-wide">
-                      <Check className="w-4 h-4 text-[#E5A93C] shrink-0" />
-                      <span>FOTOGRAFÍA ARTÍSTICA</span>
-                    </div>
-                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
-                      Sesiones fotográficas conceptuales para portadas de sencillos/álbumes, prensa y material editorial.
-                    </p>
-                  </div>
-                </div>
-
-                {/* Badges */}
-                <div className="flex flex-wrap gap-2 pt-1">
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
-                    Portadas de Álbum y EP
-                  </span>
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
-                    Identidad Visual 360°
-                  </span>
-                </div>
-              </div>
-
-              {/* Bottom CTA */}
-              <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                <span className="text-xs font-mono text-[#9AA4B2]">BRAND UNIVERSE</span>
-                <a
-                  href="#contacto"
-                  className="text-xs font-montserrat font-bold text-[#E5A93C] hover:underline flex items-center gap-1.5"
-                >
-                  <span>COTIZAR CATEGORÍA B</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </a>
-              </div>
+            <div className="font-gothic text-xs text-white uppercase font-bold tracking-wider mt-1">
+              ALTA DEFINICIÓN
             </div>
-          )}
-
-          {/* CATEGORÍA C: Fotografía de Producto y E-commerce */}
-          {(activeCategoryTab === 'all' || activeCategoryTab === 'C') && (
-            <div className="rounded-2xl bg-[#131720]/90 border border-white/10 hover:border-[#00D2FF]/50 transition-all duration-300 p-6 sm:p-8 flex flex-col justify-between shadow-xl group">
-              <div className="space-y-6">
-                {/* Header info */}
-                <div className="flex items-start justify-between">
-                  <div className="flex items-center gap-3">
-                    <div className="p-3 rounded-xl bg-[#00D2FF]/10 text-[#00D2FF] border border-[#00D2FF]/30 group-hover:scale-105 transition-transform">
-                      <ShoppingBag className="w-6 h-6" />
-                    </div>
-                    <div>
-                      <div className="text-[11px] font-mono text-[#00D2FF] uppercase tracking-wider font-semibold">
-                        CATEGORÍA C • HIGH DEFINITION
-                      </div>
-                      <h3 className="font-bebas text-3xl text-white tracking-wide">
-                        FOTOGRAFÍA DE PRODUCTO Y E-COMMERCE
-                      </h3>
-                    </div>
-                  </div>
-                  <span className="font-mono text-xs text-[#9AA4B2] px-2 py-1 rounded bg-black/40 border border-white/5">
-                    03
-                  </span>
-                </div>
-
-                {/* Mockup wrapper slot */}
-                <div className="relative rounded-xl overflow-hidden bg-black/50 border border-white/10">
-                  <ImageSlotWrapper
-                    slotId="service-c"
-                    title="Mockup Cat. C: Fotografía E-commerce & Merch"
-                    aspectRatio="aspect-video"
-                    placeholderText="img"
-                    showViewfinderMarks={true}
-                    viewfinderTopLeft="HIGH RES • STILLS"
-                    viewfinderTopRight="CATÁLOGO 2025"
-                    customOverlay={
-                      <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-black/90 to-transparent">
-                        <span className="text-[10px] font-mono text-[#00D2FF] uppercase">
-                          MOCKUP • MERCHANDISING & VINILOS
-                        </span>
-                      </div>
-                    }
-                  />
-                </div>
-
-                {/* Exact Services List */}
-                <div className="space-y-4 pt-2">
-                  <div className="p-3.5 rounded-lg bg-black/30 border border-white/5 space-y-1.5">
-                    <div className="flex items-center gap-2 text-white font-gothic font-bold text-sm tracking-wide">
-                      <Check className="w-4 h-4 text-[#00D2FF] shrink-0" />
-                      <span>FOTOGRAFÍA E-COMMERCE & MERCHANDISING</span>
-                    </div>
-                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
-                      Captura profesional de alta calidad para tiendas virtuales, catálogos y plataformas e-commerce (ropa, vinilos, CD, accesorios y productos oficiales de la marca o del artista) con iluminación y encuadres enfocados en la conversión y la identidad visual.
-                    </p>
-                  </div>
-                </div>
-
-                {/* Badges */}
-                <div className="flex flex-wrap gap-2 pt-1">
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
-                    Lookbooks Urbanos
-                  </span>
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
-                    Campañas de Indumentaria
-                  </span>
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
-                    Medium Format Stills
-                  </span>
-                </div>
-              </div>
-
-              {/* Bottom CTA */}
-              <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                <span className="text-xs font-mono text-[#9AA4B2]">CONVERSION & STYLE</span>
-                <a
-                  href="#contacto"
-                  className="text-xs font-montserrat font-bold text-[#00D2FF] hover:underline flex items-center gap-1.5"
-                >
-                  <span>COTIZAR CATEGORÍA C</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </a>
-              </div>
+            <div className="text-[11px] font-poppins text-[#9AA4B2] mt-0.5">
+              Colorización cinematográfica.
             </div>
-          )}
+          </div>
 
-          {/* CATEGORÍA D: Estrategia y Contenido para Lanzamientos */}
-          {(activeCategoryTab === 'all' || activeCategoryTab === 'D') && (
-            <div className="rounded-2xl bg-[#131720]/90 border border-white/10 hover:border-[#E5A93C]/50 transition-all duration-300 p-6 sm:p-8 flex flex-col justify-between shadow-xl group">
-              <div className="space-y-6">
-                {/* Header info */}
-                <div className="flex items-start justify-between">
-                  <div className="flex items-center gap-3">
-                    <div className="p-3 rounded-xl bg-[#E5A93C]/10 text-[#E5A93C] border border-[#E5A93C]/30 group-hover:scale-105 transition-transform">
-                      <Share2 className="w-6 h-6" />
-                    </div>
-                    <div>
-                      <div className="text-[11px] font-mono text-[#E5A93C] uppercase tracking-wider font-semibold">
-                        CATEGORÍA D • VIRAL REACH
-                      </div>
-                      <h3 className="font-bebas text-3xl text-white tracking-wide">
-                        ESTRATEGIA Y CONTENIDO PARA LANZAMIENTOS
-                      </h3>
-                    </div>
-                  </div>
-                  <span className="font-mono text-xs text-[#9AA4B2] px-2 py-1 rounded bg-black/40 border border-white/5">
-                    04
-                  </span>
-                </div>
-
-                {/* Mockup wrapper slot */}
-                <div className="relative rounded-xl overflow-hidden bg-black/50 border border-white/10">
-                  <ImageSlotWrapper
-                    slotId="service-d"
-                    title="Mockup Cat. D: Estrategia y Contenido para Lanzamientos"
-                    aspectRatio="aspect-video"
-                    placeholderText="img"
-                    showViewfinderMarks={true}
-                    viewfinderTopLeft="VERTICAL 9:16"
-                    viewfinderTopRight="HYPE ENGINE"
-                    customOverlay={
-                      <div className="absolute inset-x-0 bottom-0 p-3 bg-gradient-to-t from-black/90 to-transparent">
-                        <span className="text-[10px] font-mono text-[#E5A93C] uppercase">
-                          MOCKUP • TEASERS, REELS & EPK
-                        </span>
-                      </div>
-                    }
-                  />
-                </div>
-
-                {/* Exact Services List */}
-                <div className="space-y-4 pt-2">
-                  <div className="p-3.5 rounded-lg bg-black/30 border border-white/5 space-y-1.5">
-                    <div className="flex items-center gap-2 text-white font-gothic font-bold text-sm tracking-wide">
-                      <Check className="w-4 h-4 text-[#E5A93C] shrink-0" />
-                      <span>TEASERS Y AVANCES</span>
-                    </div>
-                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
-                      Piezas cortas diseñadas para generar expectativa (hype) previa al estreno de un sencillo o proyecto audiovisual.
-                    </p>
-                  </div>
-
-                  <div className="p-3.5 rounded-lg bg-black/30 border border-white/5 space-y-1.5">
-                    <div className="flex items-center gap-2 text-white font-gothic font-bold text-sm tracking-wide">
-                      <Check className="w-4 h-4 text-[#E5A93C] shrink-0" />
-                      <span>CONTENIDO PARA REDES SOCIALES</span>
-                    </div>
-                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
-                      Captura y edición de videos optimizados en formato vertical (Reels, TikTok, Shorts) para maximizar el alcance en plataformas digitales.
-                    </p>
-                  </div>
-
-                  <div className="p-3.5 rounded-lg bg-black/30 border border-white/5 space-y-1.5">
-                    <div className="flex items-center gap-2 text-white font-gothic font-bold text-sm tracking-wide">
-                      <Check className="w-4 h-4 text-[#E5A93C] shrink-0" />
-                      <span>PRESS KIT ELECTRÓNICO (EPK)</span>
-                    </div>
-                    <p className="font-poppins text-xs text-[#D5DBE5] pl-6 leading-relaxed">
-                      Dossier audiovisual y fotográfico profesional para presentar tu proyecto a medios de comunicación, sellos discográficos, curadores y festivales.
-                    </p>
-                  </div>
-                </div>
-
-                {/* Badges */}
-                <div className="flex flex-wrap gap-2 pt-1">
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
-                    Campañas Pre-Save & Singles
-                  </span>
-                  <span className="px-2.5 py-1 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#D5DBE5]">
-                    Multiplatform Deploy
-                  </span>
-                </div>
-              </div>
-
-              {/* Bottom CTA */}
-              <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-                <span className="text-xs font-mono text-[#9AA4B2]">HYPE CAMPAIGNS</span>
-                <a
-                  href="#contacto"
-                  className="text-xs font-montserrat font-bold text-[#E5A93C] hover:underline flex items-center gap-1.5"
-                >
-                  <span>COTIZAR CATEGORÍA D</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </a>
-              </div>
+          <div className="p-5 rounded-xl bg-[#131720] border border-white/5">
+            <div className="font-bebas text-2xl sm:text-4xl text-white tracking-wider">
+              EN CRECIMIENTO
             </div>
-          )}
-        </div>
-
-        {/* Technical Gear / Production Standard Box (from Image 5) */}
-        <div className="mt-16 p-6 sm:p-8 rounded-2xl bg-[#151922]/80 border border-white/10">
-          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-            <div className="space-y-1">
-              <div className="flex items-center gap-2 text-xs font-mono text-[#00D2FF] uppercase tracking-wider">
-                <Cpu className="w-4 h-4" />
-                <span>ARSENAL TÉCNICO • RODAJE & POSTPRODUCCIÓN</span>
-              </div>
-              <h4 className="font-bebas text-2xl sm:text-3xl text-white tracking-wide">
-                ESTÁNDAR CINE & COLOR
-              </h4>
+            <div className="font-gothic text-xs text-white uppercase font-bold tracking-wider mt-1">
+              AUDIENCIA
             </div>
+            <div className="text-[11px] font-poppins text-[#9AA4B2] mt-0.5">
+              Construyendo comunidad proyecto a proyecto
+            </div>
+          </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 flex-1 lg:max-w-3xl">
-              <div className="p-3 rounded-lg bg-black/40 border border-white/5 text-center">
-                <div className="font-mono text-xs font-bold text-white">RED KOMODO</div>
-                <div className="text-[10px] font-mono text-[#9AA4B2]">6K RAW CINE</div>
-              </div>
-              <div className="p-3 rounded-lg bg-black/40 border border-white/5 text-center">
-                <div className="font-mono text-xs font-bold text-white">SONY FX6</div>
-                <div className="text-[10px] font-mono text-[#9AA4B2]">4K 120P DCI</div>
-              </div>
-              <div className="p-3 rounded-lg bg-black/40 border border-white/5 text-center">
-                <div className="font-mono text-xs font-bold text-white">ATLAS ANAMORPHIC</div>
-                <div className="text-[10px] font-mono text-[#9AA4B2]">ORION 2X</div>
-              </div>
-              <div className="p-3 rounded-lg bg-black/40 border border-white/5 text-center">
-                <div className="font-mono text-xs font-bold text-white">APUTURE LIGHTING</div>
-                <div className="text-[10px] font-mono text-[#9AA4B2]">RGBWW PRO</div>
-              </div>
-              <div className="p-3 rounded-lg bg-black/40 border border-white/5 text-center col-span-2 sm:col-span-1">
-                <div className="font-mono text-xs font-bold text-[#E5A93C]">DAVINCI RESOLVE</div>
-                <div className="text-[10px] font-mono text-[#9AA4B2]">STUDIO SUITE</div>
-              </div>
+          <div className="p-5 rounded-xl bg-[#131720] border border-white/5">
+            <div className="font-bebas text-2xl sm:text-4xl text-[#00D2FF] tracking-wider">
+              1 A 1
+            </div>
+            <div className="font-gothic text-xs text-white uppercase font-bold tracking-wider mt-1">
+              TRATO DIRECTO
+            </div>
+            <div className="text-[11px] font-poppins text-[#9AA4B2] mt-0.5">
+              Acompañamiento cercano en cada etapa
             </div>
           </div>
         </div>
 
-        {/* Section Bottom Quote Banner */}
-        <div className="mt-12 p-8 rounded-2xl bg-gradient-to-r from-[#00D2FF]/10 via-[#151922] to-[#E5A93C]/10 border border-white/10 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
-          <div>
-            <div className="text-xs font-mono text-[#00D2FF] uppercase tracking-wider">
+        {/* Section Bottom Banner (from Image 7) */}
+        <div className="mt-16 p-8 sm:p-10 rounded-2xl bg-gradient-to-r from-[#121620] via-[#1A2230] to-[#121620] border border-[#00D2FF]/20 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+          <div className="space-y-1 max-w-xl">
+            <div className="text-xs font-mono text-[#00D2FF] uppercase tracking-widest">
               ¿TIENES UN PROYECTO EN MENTE?
             </div>
-            <h4 className="font-bebas text-2xl sm:text-3xl text-white tracking-wide mt-0.5">
-              DISEÑAMOS PRESUPUESTOS Y PLANES A LA MEDIDA DE TU PRODUCCIÓN
-            </h4>
+            <h3 className="font-bebas text-3xl sm:text-4xl text-white tracking-wide">
+              LLEVAMOS TU MÚSICA A LAS PANTALLAS DEL MUNDO
+            </h3>
+            <p className="font-poppins text-xs text-[#D5DBE5]">
+              Agenda una llamada con el equipo de 974Producciones y descubriremos juntos un plan de rodaje especializado para cada artista, canción y género musical.
+            </p>
           </div>
 
-          <Link
-            to="/contacto"
-            className="px-6 py-3.5 rounded bg-[#00D2FF] hover:bg-[#47D6FF] text-black font-gothic font-bold text-xs tracking-wider uppercase transition-all shrink-0 shadow-[0_0_20px_rgba(0,210,255,0.4)]"
-          >
-            SOLICITAR COTIZACIÓN PERSONALIZADA ⚡
-          </Link>
+          <div className="flex flex-wrap items-center justify-center gap-3 shrink-0">
+            <Link
+              to="/contacto"
+              className="px-6 py-3 rounded bg-[#00D2FF] hover:bg-[#47D6FF] text-black font-gothic font-bold text-xs tracking-wider uppercase transition-all shadow-[0_0_20px_rgba(0,210,255,0.4)]"
+            >
+              COTIZAR PRODUCCIÓN
+            </Link>
+          </div>
         </div>
       </div>
+
+
+      {abierto && createPortal(
+        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/85 backdrop-blur-md" onClick={() => setAbierto(null)}>
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-label={abierto.titulo}
+            onClick={(e) => e.stopPropagation()}
+            className="bg-[#12151D] border border-white/20 rounded-xl p-6 max-w-xl w-full max-h-[90vh] overflow-y-auto space-y-4"
+          >
+            <div className="flex items-start justify-between gap-4">
+              <h2 className="font-bebas text-3xl text-white tracking-wide leading-tight">{abierto.titulo}</h2>
+              <button type="button" onClick={() => setAbierto(null)} className="text-white/70 hover:text-white p-1" aria-label="Cerrar ficha">✕</button>
+            </div>
+            {/* object-contain: la foto se ve completa, sin recortes */}
+            <img src={imagenes[abierto.id]} alt={abierto.titulo} className="w-full max-h-[50vh] object-contain rounded-lg bg-black" />
+            <p className="font-poppins text-sm text-[#D5DBE5] leading-relaxed">{abierto.descripcion}</p>
+            <div className="p-3 rounded bg-black/40 text-xs font-mono space-y-1">
+              <div className="text-[#D5DBE5]">Locación: {abierto.locacion}</div>
+              <div className="text-[#E5A93C]">Créditos: {abierto.creditos}</div>
+            </div>
+            <Link to="/contacto" className="inline-block px-4 py-2 text-xs bg-[#00D2FF] text-black font-semibold rounded">
+              Cotizar proyecto similar
+            </Link>
+          </div>
+        </div>
+      ,
+        document.body
+      )}
     </section>
   );
 };

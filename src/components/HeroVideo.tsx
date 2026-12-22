@@ -37,7 +37,7 @@ export const HeroVideo: React.FC = () => {
           de tu talento y proyectarlo al mundo.
         </p>
         <div className="flex flex-wrap justify-center gap-4 font-gothic font-bold text-sm uppercase tracking-widest">
-          <Link to="/galeria" className="px-7 py-3.5 rounded bg-[#00D2FF] hover:bg-[#47D6FF] text-black flex items-center gap-2">
+          <Link to="/servicios" className="px-7 py-3.5 rounded bg-[#00D2FF] hover:bg-[#47D6FF] text-black flex items-center gap-2">
             <Play className="w-4 h-4 fill-current" /> Explorar proyectos
           </Link>
           <Link to="/contacto" className="px-7 py-3.5 rounded bg-black/60 text-[#E5A93C] border border-[#E5A93C] flex items-center gap-2">

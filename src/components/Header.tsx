@@ -21,7 +21,6 @@ export const Header: React.FC = () => {
     { id: 'inicio', label: 'INICIO', path: '/' },
     { id: 'quienes-somos', label: 'QUIÉNES SOMOS', path: '/quienes-somos' },
     { id: 'servicios', label: 'SERVICIOS', path: '/servicios' },
-    { id: 'galeria', label: 'GALERÍA', path: '/galeria' },
     { id: 'contacto', label: 'CONTACTO', path: '/contacto' },
   ];
 

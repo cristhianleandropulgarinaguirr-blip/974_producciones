@@ -1,3 +1,4 @@
+import { servicios } from '../config/servicios';
 import React, { useState } from 'react';
 import { MapPin, Phone, Mail, Clock, Send, CheckCircle2, MessageSquare, ExternalLink, Radio } from 'lucide-react';
 import { ContactFormData } from '../types';
@@ -12,7 +13,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
     fullName: '',
     email: '',
     phone: '',
-    serviceType: 'Videoclips Musicales (Cat. A)',
+    serviceType: servicios[0].titulo,
     projectDetails: '',
   });
 
@@ -278,7 +279,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                           fullName: '',
                           email: '',
                           phone: '',
-                          serviceType: 'Videoclips Musicales (Cat. A)',
+                          serviceType: servicios[0].titulo,
                           projectDetails: '',
                         });
                       }}
@@ -361,30 +362,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                       onChange={(e) => setFormData({ ...formData, serviceType: e.target.value })}
                       className="w-full px-4 py-2.5 rounded-lg bg-black/80 border border-white/15 text-white text-xs font-poppins focus:outline-none focus:border-[#00D2FF] transition-colors"
                     >
-                      <option value="Videoclips Musicales (Cat. A)">
-                        Categoría A: Videoclips Musicales
-                      </option>
-                      <option value="Cobertura Audiovisual y Eventos (Cat. A)">
-                        Categoría A: Cobertura Audiovisual / En Vivo / BTS
-                      </option>
-                      <option value="Dirección Creativa y Branding (Cat. B)">
-                        Categoría B: Dirección Creativa & Desarrollo de Marca
-                      </option>
-                      <option value="Fotografía Artística de Portada / Editorial (Cat. B)">
-                        Categoría B: Fotografía Artística & Editorial
-                      </option>
-                      <option value="Fotografía E-commerce & Merchandising (Cat. C)">
-                        Categoría C: Fotografía E-commerce & Merchandising
-                      </option>
-                      <option value="Teasers & Contenido para Redes (Cat. D)">
-                        Categoría D: Teasers, Reels & TikToks Verticales
-                      </option>
-                      <option value="Press Kit Electrónico EPK (Cat. D)">
-                        Categoría D: Press Kit Electrónico (EPK)
-                      </option>
-                      <option value="Paquete Completo 360°">
-                        Paquete Completo Integral 360° (Video + Foto + Hype)
-                      </option>
+                      {servicios.map((s) => (
+                        <option key={s.id} value={s.titulo}>{s.titulo}</option>
+                      ))}
+                      <option value="Otro proyecto">Otro proyecto</option>
                     </select>
                   </div>
 

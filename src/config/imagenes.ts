@@ -4,8 +4,8 @@
 //  Cómo se cambia una foto:
 //    1. Copia la foto nueva a la carpeta  public/
 //    2. Cambia el nombre del archivo en la línea que quieras de abajo.
-//    Ejemplo:  'service-a': '/11.jpeg'   →   'service-a': '/16.jpeg'
-//  La clave de la izquierda (ej. 'service-a') NO se cambia: es el "nombre del
+//    Ejemplo:  'servicio-2': '/11.jpeg'   →   'servicio-2': '/16.jpeg'
+//  La clave de la izquierda (ej. 'servicio-2') NO se cambia: es el "nombre del
 //  espacio" que usan los componentes. Solo cambias el archivo de la derecha.
 // =====================================================================
 
@@ -15,12 +15,6 @@ export const imagenes: Record<string, string> = {
   'rene-mahecha': '/4.jpeg',
   'bg-overlay': '/2.jpeg', // fondo de toda la página
 
-  // Sección Servicios (categorías A, B, C, D)
-  'service-a': '/11.jpeg',
-  'service-b': '/10.jpeg',
-  'service-c': '/12.jpeg',
-  'service-d': '/14.jpeg',
-
   // Quiénes Somos y portada
   'bts-set-1': '/9.jpeg',
   'bts-set-2': '/14.jpeg',
@@ -29,13 +23,13 @@ export const imagenes: Record<string, string> = {
   'about-bts-2': '/15.jpeg',
   'about-bts-3': '/20.jpeg',
 
-  // Galería de producciones
-  'gallery-1': '/13.jpeg',
-  'gallery-2': '/7.jpeg',
-  'gallery-3': '/19.jpeg',
-  'gallery-4': '/12.jpeg',
-  'gallery-5': '/20.jpeg',
-  'gallery-6': '/1.webp',
+  // Página Servicios
+  'servicio-1': '/13.jpeg',
+  'servicio-2': '/servicios/portadas.jpg',
+  'servicio-3': '/servicios/fotografia.jpg',
+  'servicio-4': '/servicios/concierto.jpg',
+  'servicio-5': '/servicios/cypher.jpg',
+  'servicio-6': '/servicios/videoarte.jpg',
 };
 
 // Videos (ya comprimidos). "poster" es la imagen que se ve antes de darle play.
