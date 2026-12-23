@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Instagram, Facebook } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { imagenes } from '../config/imagenes';
-import { REDES } from '../config/sitio';
+import { RedesSociales } from './RedesSociales';
 
 export const Header: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -55,7 +55,7 @@ export const Header: React.FC = () => {
                 <span className="font-bebas text-3xl sm:text-4xl tracking-wider text-[#D7C3B9] transition-all duration-300 group-hover:text-[#00D2FF] drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">
                   974
                 </span>
-                <span className="ml-2 text-[9px] font-mono tracking-widest text-[#D7C3B9]/80 uppercase hidden sm:inline-block">
+                <span className="ml-2 text-xs font-mono tracking-widest text-[#D7C3B9]/80 uppercase hidden sm:inline-block">
                   PRODUCCIONES
                 </span>
               </div>
@@ -89,31 +89,7 @@ export const Header: React.FC = () => {
           })}
         </nav>
 
-        {/* Desktop Right Side: Redes Sociales */}
-        <div className="hidden md:flex items-center gap-4">
-          {REDES.instagram && (
-          <a
-            href={REDES.instagram}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="p-2 rounded-full text-[#D5DBE5] hover:text-[#00D2FF] hover:bg-white/5 transition-colors"
-            aria-label="Instagram de 974 Producciones"
-          >
-            <Instagram className="w-4 h-4" />
-          </a>
-          )}
-          {REDES.facebook && (
-          <a
-            href={REDES.facebook}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="p-2 rounded-full text-[#D5DBE5] hover:text-[#00D2FF] hover:bg-white/5 transition-colors"
-            aria-label="Facebook de 974 Producciones"
-          >
-            <Facebook className="w-4 h-4" />
-          </a>
-          )}
-        </div>
+        <RedesSociales className="hidden lg:flex" />
 
         {/* Mobile Hamburger Button */}
         <div className="flex items-center gap-2 md:hidden">
@@ -154,32 +130,7 @@ export const Header: React.FC = () => {
             })}
           </nav>
 
-          <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
-            <div className="flex items-center gap-3">
-              {REDES.instagram && (
-              <a
-                href={REDES.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p-2 rounded-full bg-white/5 text-[#D5DBE5] hover:text-[#00D2FF]"
-                aria-label="Instagram"
-              >
-                <Instagram className="w-4 h-4" />
-              </a>
-              )}
-              {REDES.facebook && (
-              <a
-                href={REDES.facebook}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p-2 rounded-full bg-white/5 text-[#D5DBE5] hover:text-[#00D2FF]"
-                aria-label="Facebook"
-              >
-                <Facebook className="w-4 h-4" />
-              </a>
-              )}
-            </div>
-          </div>
+          <RedesSociales className="mt-6 justify-center" />
         </div>
       )}
     </header>

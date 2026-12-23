@@ -12,7 +12,7 @@
     font-family: var(--font-poppins);
     background-color: #0A0C10;
     color: #E2E2E8;
-    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
     overflow-x: hidden;
   }
 }
@@ -86,3 +86,6 @@
 
 /* Sin sombra en botones de fondo claro */
 [class*="bg-[#00D2FF]"], [class*="bg-[#E5A93C]"] { text-shadow: none; }
+
+/* Foco visible para quien navega con teclado */
+a:focus-visible, button:focus-visible { outline: 2px solid #00D2FF; outline-offset: 3px; }

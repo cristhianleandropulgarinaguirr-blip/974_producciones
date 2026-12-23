@@ -27,10 +27,10 @@ export const ENLACE_MAPA =
 // Redes sociales: pega el enlace completo del perfil entre las comillas.
 // Si queda vacío (''), su icono no se muestra.
 export const REDES = {
-  instagram: '',
-  facebook: '',
-  youtube: '',
-  vimeo: '',
+  instagram: 'https://www.instagram.com/nuevesetentaycuatro/',
+  facebook: 'https://www.facebook.com/share/1Czei9WsVP/',
+  youtube: 'https://youtube.com/@974producciones',
+  tiktok: 'https://www.tiktok.com/@974renemahecha',
 };
 
 // Envío del formulario de cotización al CORREO (opcional, gratis).

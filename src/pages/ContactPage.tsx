@@ -3,6 +3,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronRight } from 'lucide-react';
 import { ContactSection } from '../components/ContactSection';
+import { RedesSociales } from '../components/RedesSociales';
 
 export const ContactPage: React.FC = () => {
   const handleDirectWhatsApp = (customText?: string) => {
@@ -17,11 +18,11 @@ export const ContactPage: React.FC = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Breadcrumbs */}
-        <div className="flex items-center gap-2 text-xs font-mono text-[#9AA4B2] mb-6">
+        <div className="flex items-center gap-2 text-xs font-mono text-[#C3CBD8] mb-6">
           <Link to="/" className="hover:text-[#00D2FF] transition-colors">
             INICIO
           </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-white/30" />
+          <ChevronRight className="w-3.5 h-3.5 text-white/75" />
           <span className="text-[#00D2FF] uppercase font-semibold">CONTACTO</span>
         </div>
       </div>
@@ -33,7 +34,7 @@ export const ContactPage: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 mt-12">
         <div className="p-8 rounded-2xl bg-[#131720]/90 border border-white/10 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="space-y-1 text-center sm:text-left">
-            <span className="text-[10px] font-mono text-[#00D2FF] uppercase tracking-wider">
+            <span className="text-xs font-mono text-[#00D2FF] uppercase tracking-wider">
               REDES & COMUNIDAD
             </span>
             <h3 className="font-bebas text-2xl sm:text-3xl text-white tracking-wide">
@@ -42,6 +43,7 @@ export const ContactPage: React.FC = () => {
             <p className="font-poppins text-xs text-[#D5DBE5]">
               Publicamos adelantos exclusivos de rodajes, color grading y lanzamientos en Bogotá.
             </p>
+            <RedesSociales className="pt-3 justify-center sm:justify-start" />
           </div>
 
           <div className="flex flex-wrap items-center gap-3 shrink-0">

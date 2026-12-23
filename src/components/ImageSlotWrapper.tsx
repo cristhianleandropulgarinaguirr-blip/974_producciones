@@ -58,7 +58,7 @@ export const ImageSlotWrapper: React.FC<ImageSlotWrapperProps> = ({
 
       {showViewfinderMarks && (
         <div className="absolute inset-0 pointer-events-none p-3 flex flex-col justify-between z-10">
-          <div className="flex items-center justify-between text-[10px] font-mono text-[#47D6FF]/80 uppercase tracking-wider">
+          <div className="flex items-center justify-between text-xs font-mono text-[#47D6FF]/80 uppercase tracking-wider">
             <span>{viewfinderTopLeft || '4K RAW • 24FPS'}</span>
             <span className="flex items-center gap-1 text-[#FAB005]">
               <span className="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse" />

@@ -12,11 +12,11 @@ export const AboutPage: React.FC = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Breadcrumbs Navigation */}
-        <div className="flex items-center gap-2 text-xs font-mono text-[#9AA4B2] mb-6">
+        <div className="flex items-center gap-2 text-xs font-mono text-[#C3CBD8] mb-6">
           <Link to="/" className="hover:text-[#00D2FF] transition-colors">
             INICIO
           </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-white/30" />
+          <ChevronRight className="w-3.5 h-3.5 text-white/75" />
           <span className="text-[#00D2FF] uppercase font-semibold">QUIÉNES SOMOS</span>
         </div>
 
@@ -48,7 +48,7 @@ export const AboutPage: React.FC = () => {
                   placeholderText="img"
                   customOverlay={
                     <div className="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-black/95 via-black/60 to-transparent flex flex-col justify-end pointer-events-auto">
-                      <span className="self-start mb-2 px-2 py-0.5 rounded bg-black/60 text-[#00D2FF] text-[10px] font-mono font-bold tracking-wider uppercase border border-[#00D2FF]/30">
+                      <span className="self-start mb-2 px-2 py-0.5 rounded bg-black/60 text-[#00D2FF] text-xs font-mono font-bold tracking-wider uppercase border border-[#00D2FF]/30">
                         DIRECTOR & PRODUCTOR GENERAL - COLOMBIA
                       </span>
                       <h3 className="font-bebas text-3xl sm:text-4xl text-white tracking-wider">
@@ -105,13 +105,13 @@ export const AboutPage: React.FC = () => {
                 </div>
                 <div className="text-xs font-poppins italic text-[#D5DBE5]">
                   "La imagen no acompaña a la música; la corona y la vuelve eterna."
-                  <span className="block not-italic font-mono text-[10px] text-[#E5A93C] mt-0.5">
+                  <span className="block not-italic font-mono text-xs text-[#E5A93C] mt-0.5">
                     — René Mahecha, Director Visual
                   </span>
                 </div>
               </div>
 
-              <div className="px-3 py-1.5 rounded bg-white/5 border border-white/10 text-[10px] font-mono text-[#00D2FF] shrink-0">
+              <div className="px-3 py-1.5 rounded bg-white/5 border border-white/10 text-xs font-mono text-[#00D2FF] shrink-0">
                 974 CREATIVE CREW ©
               </div>
             </div>
@@ -121,7 +121,7 @@ export const AboutPage: React.FC = () => {
         {/* Bottom Route Navigation Card */}
         <div className="mt-16 p-8 rounded-2xl bg-gradient-to-r from-[#121620] via-[#18212D] to-[#121620] border border-white/10 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
-            <span className="text-[10px] font-mono text-[#00D2FF] uppercase tracking-wider">
+            <span className="text-xs font-mono text-[#00D2FF] uppercase tracking-wider">
               SIGUIENTE PASO
             </span>
             <h3 className="font-bebas text-2xl sm:text-3xl text-white tracking-wide mt-0.5">

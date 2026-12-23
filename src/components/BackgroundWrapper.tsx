@@ -12,12 +12,12 @@ export const BackgroundWrapper: React.FC<{ children: React.ReactNode }> = ({ chi
         {/* Background Image - clearly visible with vibrant clarity */}
         <img
           src={activeBg}
-          alt="974 Producciones Fondo Cinematográfico"
-          className="w-full h-full object-cover object-center scale-105 transition-transform duration-1000 ease-out"
+          alt=""
+          className="w-full h-full object-cover object-center"
         />
 
         {/* Ambient Long-Exposure Light Streaks over the background */}
-        <div className="absolute inset-0 pointer-events-none mix-blend-screen opacity-50">
+        <div className="absolute inset-0 pointer-events-none mix-blend-screen opacity-20">
           <svg
             className="w-full h-full"
             xmlns="http://www.w3.org/2000/svg"
@@ -62,7 +62,7 @@ export const BackgroundWrapper: React.FC<{ children: React.ReactNode }> = ({ chi
         </div>
 
         {/* Soft, Transparent Overlay - NOT pitch dark, so the background image is clearly visible */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#07090D]/80 via-[#0A0C10]/78 to-[#07090D]/85" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#07090D]/90 via-[#0A0C10]/92 to-[#07090D]/94" />
 
         {/* Subtle vignette around corners only */}
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_40%,rgba(5,7,10,0.65)_100%)]" />

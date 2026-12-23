@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Instagram, Facebook, Video, Youtube, ArrowUp } from 'lucide-react';
-import { REDES } from '../config/sitio';
+import { ArrowUp } from 'lucide-react';
+import { RedesSociales } from './RedesSociales';
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -19,7 +19,7 @@ export const Footer: React.FC = () => {
                 974<span className="text-[#00D2FF]">PRODUCCIONES</span>
               </span>
             </Link>
-            <p className="font-poppins text-xs text-[#9AA4B2] leading-relaxed">
+            <p className="font-poppins text-xs text-[#C3CBD8] leading-relaxed">
               Productora audiovisual y cinematográfica independiente con base en Bogotá, Colombia. Dirección de arte, videoclips y universos visuales con carácter.
             </p>
           </div>
@@ -40,57 +40,11 @@ export const Footer: React.FC = () => {
             </Link>
           </div>
 
-          {/* Social Links */}
-          <div className="flex items-center gap-3">
-            {REDES.instagram && (
-            <a
-              href={REDES.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2.5 rounded-full bg-white/5 hover:bg-[#00D2FF]/20 hover:text-[#00D2FF] text-white/70 transition-colors"
-              aria-label="Instagram"
-            >
-              <Instagram className="w-4 h-4" />
-            </a>
-            )}
-            {REDES.facebook && (
-            <a
-              href={REDES.facebook}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2.5 rounded-full bg-white/5 hover:bg-[#00D2FF]/20 hover:text-[#00D2FF] text-white/70 transition-colors"
-              aria-label="Facebook"
-            >
-              <Facebook className="w-4 h-4" />
-            </a>
-            )}
-            {REDES.youtube && (
-            <a
-              href={REDES.youtube}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2.5 rounded-full bg-white/5 hover:bg-red-500/20 hover:text-red-400 text-white/70 transition-colors"
-              aria-label="YouTube"
-            >
-              <Youtube className="w-4 h-4" />
-            </a>
-            )}
-            {REDES.vimeo && (
-            <a
-              href={REDES.vimeo}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2.5 rounded-full bg-white/5 hover:bg-[#00D2FF]/20 hover:text-[#00D2FF] text-white/70 transition-colors"
-              aria-label="Vimeo"
-            >
-              <Video className="w-4 h-4" />
-            </a>
-            )}
-          </div>
+          <RedesSociales />
         </div>
 
         {/* Bottom Bar */}
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#9AA4B2]">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-[#C3CBD8]">
           <div>
             © {new Date().getFullYear()} 974 Producciones. Todos los derechos reservados. Bogotá, Colombia.
           </div>

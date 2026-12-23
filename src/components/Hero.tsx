@@ -50,7 +50,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp }) => {
                 SHOWREEL Y REGISTRO DE SET
               </h2>
             </div>
-            <span className="text-xs font-mono text-[#9AA4B2]">REPRODUCCIÓN DIRECTA • MP4</span>
+            <span className="text-xs font-mono text-[#C3CBD8]">REPRODUCCIÓN DIRECTA • MP4</span>
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {[videos.showreel, videos.cypher].map((video) => (

@@ -104,7 +104,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                     CONTACTO EN BOGOTÁ
                   </h3>
                 </div>
-                <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-[10px] font-mono">
+                <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-xs font-mono">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
                   <span>BAJO CITA</span>
                 </div>
@@ -118,7 +118,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                     <MapPin className="w-4 h-4" />
                   </div>
                   <div className="min-w-0">
-                    <div className="text-[11px] font-mono text-[#9AA4B2] uppercase">
+                    <div className="text-[11px] font-mono text-[#C3CBD8] uppercase">
                       DIRECCIÓN CREATIVA
                     </div>
                     <div className="font-montserrat text-xs font-semibold text-white mt-0.5 leading-relaxed">
@@ -134,7 +134,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                     <Phone className="w-4 h-4" />
                   </div>
                   <div className="min-w-0">
-                    <div className="text-[11px] font-mono text-[#9AA4B2] uppercase">
+                    <div className="text-[11px] font-mono text-[#C3CBD8] uppercase">
                       TELÉFONO & WHATSAPP DIRECTO
                     </div>
                     <a href={enlaceWhatsApp()} target="_blank" rel="noopener noreferrer" className="block font-montserrat text-sm font-semibold text-white hover:text-[#00D2FF] mt-0.5">
@@ -149,7 +149,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                     <Mail className="w-4 h-4" />
                   </div>
                   <div className="min-w-0">
-                    <div className="text-[11px] font-mono text-[#9AA4B2] uppercase">
+                    <div className="text-[11px] font-mono text-[#C3CBD8] uppercase">
                       CORREO DE PRODUCCIÓN
                     </div>
                     <a href={`mailto:${CORREO}`} className="block font-montserrat text-sm font-semibold text-white hover:text-[#00D2FF] mt-0.5 break-all">
@@ -164,7 +164,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                     <Clock className="w-4 h-4" />
                   </div>
                   <div className="min-w-0">
-                    <div className="text-[11px] font-mono text-[#9AA4B2] uppercase">
+                    <div className="text-[11px] font-mono text-[#C3CBD8] uppercase">
                       DISPONIBILIDAD DE RODAJES
                     </div>
                     <div className="font-montserrat text-xs font-semibold text-white mt-0.5">
@@ -205,7 +205,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                   href={ENLACE_MAPA}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="absolute bottom-3 right-3 px-2.5 py-1 rounded bg-[#00D2FF]/20 hover:bg-[#00D2FF] hover:text-black text-[#00D2FF] border border-[#00D2FF]/40 text-[10px] font-mono flex items-center gap-1 transition-colors"
+                  className="absolute bottom-3 right-3 px-2.5 py-1 rounded bg-[#00D2FF]/20 hover:bg-[#00D2FF] hover:text-black text-[#00D2FF] border border-[#00D2FF]/40 text-xs font-mono flex items-center gap-1 transition-colors"
                 >
                   <span>ABRIR MAPA</span>
                   <ExternalLink className="w-3 h-3" />
@@ -250,7 +250,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                           projectDetails: '',
                         });
                       }}
-                      className="px-4 py-2 text-xs text-white/50 hover:text-white underline"
+                      className="px-4 py-2 text-xs text-white/75 hover:text-white underline"
                     >
                       Nueva cotización
                     </button>
@@ -262,7 +262,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                     <h3 className="font-bebas text-2xl sm:text-3xl text-white tracking-wide">
                       CONTÁCTANOS
                     </h3>
-                    <span className="text-[10px] font-mono text-[#9AA4B2]">
+                    <span className="text-xs font-mono text-[#C3CBD8]">
                       * CAMPOS OBLIGATORIOS
                     </span>
                   </div>
@@ -345,7 +345,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onDirectWhatsApp
                       <label className="block text-xs font-montserrat font-semibold text-white/90">
                         Detalles del proyecto & fechas estimadas
                       </label>
-                      <span className={`text-[10px] font-mono ${charCount > 450 ? 'text-[#E5A93C]' : 'text-[#9AA4B2]'}`}>
+                      <span className={`text-xs font-mono ${charCount > 450 ? 'text-[#E5A93C]' : 'text-[#C3CBD8]'}`}>
                         {charCount}/500
                       </span>
                     </div>

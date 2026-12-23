@@ -26,7 +26,7 @@ export const ServicesSection: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <header className="mb-12 pb-6 border-b border-white/10 max-w-2xl space-y-3">
           <h1 className="font-bebas text-5xl sm:text-6xl text-white tracking-wide">
-            974 <span className="text-white/40" aria-hidden="true">|</span> <span className="text-[#E5A93C]">SERVICIOS</span>
+            974 <span className="text-white/75" aria-hidden="true">|</span> <span className="text-[#E5A93C]">SERVICIOS</span>
           </h1>
           <p className="font-poppins text-sm text-[#D5DBE5] leading-relaxed">
             974 Videos musicales & fotografía para artistas; soluciones audiovisuales para artistas musicales que creen e invierten en su propio talento.
@@ -63,7 +63,7 @@ export const ServicesSection: React.FC = () => {
             <div className="font-gothic text-xs text-white uppercase font-bold tracking-wider mt-1">
               PRODUCCIONES
             </div>
-            <div className="text-[11px] font-poppins text-[#9AA4B2] mt-0.5">
+            <div className="text-[11px] font-poppins text-[#C3CBD8] mt-0.5">
               Videos musicales y sesiones fotográficas profesionales.
             </div>
           </div>
@@ -75,7 +75,7 @@ export const ServicesSection: React.FC = () => {
             <div className="font-gothic text-xs text-white uppercase font-bold tracking-wider mt-1">
               ALTA DEFINICIÓN
             </div>
-            <div className="text-[11px] font-poppins text-[#9AA4B2] mt-0.5">
+            <div className="text-[11px] font-poppins text-[#C3CBD8] mt-0.5">
               Colorización cinematográfica.
             </div>
           </div>
@@ -87,7 +87,7 @@ export const ServicesSection: React.FC = () => {
             <div className="font-gothic text-xs text-white uppercase font-bold tracking-wider mt-1">
               AUDIENCIA
             </div>
-            <div className="text-[11px] font-poppins text-[#9AA4B2] mt-0.5">
+            <div className="text-[11px] font-poppins text-[#C3CBD8] mt-0.5">
               Construyendo comunidad proyecto a proyecto
             </div>
           </div>
@@ -99,7 +99,7 @@ export const ServicesSection: React.FC = () => {
             <div className="font-gothic text-xs text-white uppercase font-bold tracking-wider mt-1">
               TRATO DIRECTO
             </div>
-            <div className="text-[11px] font-poppins text-[#9AA4B2] mt-0.5">
+            <div className="text-[11px] font-poppins text-[#C3CBD8] mt-0.5">
               Acompañamiento cercano en cada etapa
             </div>
           </div>
