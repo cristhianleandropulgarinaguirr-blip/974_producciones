@@ -1,25 +1,44 @@
-import React from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Play, Film } from 'lucide-react';
+import { Play, Pause, Film } from 'lucide-react';
 import { imagenes, videos } from '../config/imagenes';
 
 // Portada en video. El video va sin sonido para que el navegador permita reproducirlo solo.
 export const HeroVideo: React.FC = () => {
-  // Si la persona pidió "reducir movimiento" en su equipo, se muestra solo la foto.
-  const sinMovimiento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [reproduciendo, setReproduciendo] = useState(false);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    // React no siempre aplica "muted" a tiempo y los celulares solo permiten
+    // reproducir solo un video silenciado, así que lo forzamos aquí.
+    video.defaultMuted = true;
+    video.muted = true;
+    // Con "reducir movimiento" activo no arranca solo: queda el botón para verlo.
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    // Si el navegador lo bloquea (ahorro de batería o de datos), queda el botón.
+    video.play().catch(() => {});
+  }, []);
+
+  const alternar = () => {
+    const video = videoRef.current;
+    if (!video) return;
+    if (video.paused) video.play().catch(() => {});
+    else video.pause();
+  };
 
   return (
     <div className="relative min-h-svh flex items-center justify-center overflow-hidden bg-black">
-      {sinMovimiento ? (
-        <img src={videos.portada.poster} alt="" className="absolute inset-0 w-full h-full object-cover" />
-      ) : (
-        <video
-          className="absolute inset-0 w-full h-full object-cover"
-          src={videos.portada.src}
-          poster={videos.portada.poster}
-          autoPlay muted loop playsInline preload="metadata" aria-hidden="true"
-        />
-      )}
+      <video
+        ref={videoRef}
+        className="absolute inset-0 w-full h-full object-cover"
+        src={videos.portada.src}
+        poster={videos.portada.poster}
+        muted loop playsInline preload="metadata" aria-hidden="true"
+        onPlay={() => setReproduciendo(true)}
+        onPause={() => setReproduciendo(false)}
+      />
       {/* Capa oscura: garantiza que las letras se lean sobre cualquier toma */}
       <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-[#07090D]" />
 
@@ -45,6 +64,15 @@ export const HeroVideo: React.FC = () => {
           </Link>
         </div>
       </div>
+
+      <button
+        type="button"
+        onClick={alternar}
+        className="absolute bottom-4 left-4 z-10 px-4 py-2.5 rounded-full bg-black/70 border border-white/20 text-white text-xs font-mono flex items-center gap-2"
+      >
+        {reproduciendo ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
+        {reproduciendo ? 'Pausar video' : 'Ver video'}
+      </button>
     </div>
   );
 };
