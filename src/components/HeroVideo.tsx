@@ -40,7 +40,7 @@ export const HeroVideo: React.FC = () => {
         onPause={() => setReproduciendo(false)}
       />
       {/* Capa oscura: garantiza que las letras se lean sobre cualquier toma */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-[#07090D]" />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/65 to-[#07090D]" />
 
       <div className="relative w-full min-w-0 max-w-4xl mx-auto px-4 pt-28 pb-16 text-center space-y-6">
         <img src={imagenes['logo-brand']} alt="Logo de 974 Producciones" className="h-16 sm:h-24 w-auto mx-auto" />
