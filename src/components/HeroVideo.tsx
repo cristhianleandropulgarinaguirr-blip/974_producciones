@@ -15,10 +15,17 @@ export const HeroVideo: React.FC = () => {
     // reproducir solo un video silenciado, así que lo forzamos aquí.
     video.defaultMuted = true;
     video.muted = true;
-    // Con "reducir movimiento" activo no arranca solo: queda el botón para verlo.
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    // Si el navegador lo bloquea (ahorro de batería o de datos), queda el botón.
-    video.play().catch(() => {});
+    // Intenta arrancar de una vez. Si el celular lo bloquea (ahorro de batería
+    // o de datos), lo vuelve a intentar con el primer toque en la pantalla.
+    const arrancar = () => { video.play().catch(() => {}); };
+    const primerToque = (e: Event) => {
+      // El botón de pausa/reproducir ya maneja su propio toque
+      if ((e.target as Element).closest('[data-boton-video]')) return;
+      arrancar();
+    };
+    arrancar();
+    document.addEventListener('pointerup', primerToque, { once: true });
+    return () => document.removeEventListener('pointerup', primerToque);
   }, []);
 
   const alternar = () => {
@@ -35,7 +42,7 @@ export const HeroVideo: React.FC = () => {
         className="absolute inset-0 w-full h-full object-cover"
         src={videos.portada.src}
         poster={videos.portada.poster}
-        muted loop playsInline preload="metadata" aria-hidden="true"
+        autoPlay muted loop playsInline preload="auto" aria-hidden="true"
         onPlay={() => setReproduciendo(true)}
         onPause={() => setReproduciendo(false)}
       />
@@ -67,6 +74,7 @@ export const HeroVideo: React.FC = () => {
 
       <button
         type="button"
+        data-boton-video
         onClick={alternar}
         className="absolute bottom-4 left-4 z-10 px-4 py-2.5 rounded-full bg-black/70 border border-white/20 text-white text-xs font-mono flex items-center gap-2"
       >
