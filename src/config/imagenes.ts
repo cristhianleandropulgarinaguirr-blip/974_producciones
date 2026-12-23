@@ -19,9 +19,6 @@ export const imagenes: Record<string, string> = {
   'bts-set-1': '/9.jpeg',
   'bts-set-2': '/14.jpeg',
   'bts-set-3': '/11.jpeg',
-  'about-bts-1': '/10.jpeg',
-  'about-bts-2': '/15.jpeg',
-  'about-bts-3': '/20.jpeg',
 
   // Página Servicios
   'servicio-1': '/13.jpeg',
