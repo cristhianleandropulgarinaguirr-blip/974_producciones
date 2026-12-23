@@ -15,8 +15,8 @@ export const Footer: React.FC = () => {
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-white/10">
           <div className="space-y-2 max-w-sm">
             <Link to="/" className="inline-block group">
-              <span className="font-bebas text-4xl text-white tracking-wider group-hover:text-[#00D2FF] transition-colors">
-                974 <span className="text-[#00D2FF]">PRODUCCIONES</span>
+              <span className="font-bebas text-[8vw] sm:text-4xl text-white tracking-wider group-hover:text-[#00D2FF] transition-colors">
+                974<span className="text-[#00D2FF]">PRODUCCIONES</span>
               </span>
             </Link>
             <p className="font-poppins text-xs text-[#9AA4B2] leading-relaxed">
@@ -42,6 +42,7 @@ export const Footer: React.FC = () => {
 
           {/* Social Links */}
           <div className="flex items-center gap-3">
+            {REDES.instagram && (
             <a
               href={REDES.instagram}
               target="_blank"
@@ -51,6 +52,8 @@ export const Footer: React.FC = () => {
             >
               <Instagram className="w-4 h-4" />
             </a>
+            )}
+            {REDES.facebook && (
             <a
               href={REDES.facebook}
               target="_blank"
@@ -60,6 +63,8 @@ export const Footer: React.FC = () => {
             >
               <Facebook className="w-4 h-4" />
             </a>
+            )}
+            {REDES.youtube && (
             <a
               href={REDES.youtube}
               target="_blank"
@@ -69,6 +74,8 @@ export const Footer: React.FC = () => {
             >
               <Youtube className="w-4 h-4" />
             </a>
+            )}
+            {REDES.vimeo && (
             <a
               href={REDES.vimeo}
               target="_blank"
@@ -78,6 +85,7 @@ export const Footer: React.FC = () => {
             >
               <Video className="w-4 h-4" />
             </a>
+            )}
           </div>
         </div>
 
@@ -88,8 +96,8 @@ export const Footer: React.FC = () => {
           </div>
 
           <div className="flex items-center gap-6">
-            <span className="text-[11px] text-[#D5DBE5]">
-              CINE • AUDIOVISUAL • POST-PRODUCCIÓN • FOTOGRAFÍA
+            <span className="text-[11px] text-[#D5DBE5] text-center sm:text-right">
+              VIDEOS MUSICALES • FOTOGRAFÍA PARA ARTISTAS • EDICIÓN CON ESTILO 974 • ARTE VISUAL
             </span>
 
             <button

@@ -6,7 +6,7 @@
 // =====================================================================
 
 // Número con código de país, sin "+" ni espacios (57 = Colombia)
-export const WHATSAPP_NUMERO = '573129740000';
+export const WHATSAPP_NUMERO = '573202783721';
 
 export const MENSAJE_COTIZAR =
   'Hola 974 Producciones, me gustaría cotizar un proyecto audiovisual.';
@@ -15,12 +15,22 @@ export const MENSAJE_COTIZAR =
 export const enlaceWhatsApp = (mensaje: string = MENSAJE_COTIZAR) =>
   `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(mensaje)}`;
 
-// Redes sociales  → PENDIENTE: poner los enlaces reales de 974 Producciones
+// Datos que se muestran en la página de Contacto
+export const WHATSAPP_VISIBLE = '+57 320 278 3721';
+export const CORREO = 'nuevesetentaycuatro@gmail.com';
+// Para no publicar el apartamento, borra " Ap 203" de la línea de abajo
+export const DIRECCION = 'Calle 159 54-50 Ap 203, Bogotá - Colombia';
+// El mapa busca solo la calle (sin apartamento)
+export const ENLACE_MAPA =
+  'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Calle 159 54-50, Bogotá, Colombia');
+
+// Redes sociales: pega el enlace completo del perfil entre las comillas.
+// Si queda vacío (''), su icono no se muestra.
 export const REDES = {
-  instagram: 'https://instagram.com',
-  facebook: 'https://facebook.com',
-  youtube: 'https://youtube.com',
-  vimeo: 'https://vimeo.com',
+  instagram: '',
+  facebook: '',
+  youtube: '',
+  vimeo: '',
 };
 
 // Envío del formulario de cotización al CORREO (opcional, gratis).

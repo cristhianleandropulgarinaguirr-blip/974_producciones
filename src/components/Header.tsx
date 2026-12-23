@@ -91,6 +91,7 @@ export const Header: React.FC = () => {
 
         {/* Desktop Right Side: Redes Sociales */}
         <div className="hidden md:flex items-center gap-4">
+          {REDES.instagram && (
           <a
             href={REDES.instagram}
             target="_blank"
@@ -100,6 +101,8 @@ export const Header: React.FC = () => {
           >
             <Instagram className="w-4 h-4" />
           </a>
+          )}
+          {REDES.facebook && (
           <a
             href={REDES.facebook}
             target="_blank"
@@ -109,6 +112,7 @@ export const Header: React.FC = () => {
           >
             <Facebook className="w-4 h-4" />
           </a>
+          )}
         </div>
 
         {/* Mobile Hamburger Button */}
@@ -152,6 +156,7 @@ export const Header: React.FC = () => {
 
           <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
             <div className="flex items-center gap-3">
+              {REDES.instagram && (
               <a
                 href={REDES.instagram}
                 target="_blank"
@@ -161,6 +166,8 @@ export const Header: React.FC = () => {
               >
                 <Instagram className="w-4 h-4" />
               </a>
+              )}
+              {REDES.facebook && (
               <a
                 href={REDES.facebook}
                 target="_blank"
@@ -170,6 +177,7 @@ export const Header: React.FC = () => {
               >
                 <Facebook className="w-4 h-4" />
               </a>
+              )}
             </div>
           </div>
         </div>

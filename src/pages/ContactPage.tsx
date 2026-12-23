@@ -6,7 +6,7 @@ import { ContactSection } from '../components/ContactSection';
 
 export const ContactPage: React.FC = () => {
   const handleDirectWhatsApp = (customText?: string) => {
-    window.open(enlaceWhatsApp(customText), '_blank');
+    window.open(enlaceWhatsApp(customText), '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -49,7 +49,7 @@ export const ContactPage: React.FC = () => {
               to="/servicios"
               className="px-5 py-2.5 rounded bg-[#00D2FF] hover:bg-[#47D6FF] text-black font-gothic font-bold text-xs tracking-wider uppercase transition-all shadow-[0_0_15px_rgba(0,210,255,0.4)]"
             >
-              EXPLORAR GALERÍA →
+              VER SERVICIOS →
             </Link>
             <Link
               to="/"

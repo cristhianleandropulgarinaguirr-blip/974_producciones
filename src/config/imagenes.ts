@@ -22,11 +22,11 @@ export const imagenes: Record<string, string> = {
 
   // Página Servicios
   'servicio-1': '/13.jpeg',
-  'servicio-2': '/servicios/portadas.jpg',
-  'servicio-3': '/servicios/fotografia.jpg',
-  'servicio-4': '/servicios/concierto.jpg',
-  'servicio-5': '/servicios/cypher.jpg',
-  'servicio-6': '/servicios/videoarte.jpg',
+  'servicio-2': '/fotos-servicios/portadas.jpg',
+  'servicio-3': '/fotos-servicios/fotografia.jpg',
+  'servicio-4': '/fotos-servicios/concierto.jpg',
+  'servicio-5': '/fotos-servicios/cypher.jpg',
+  'servicio-6': '/fotos-servicios/videoarte.jpg',
 };
 
 // Videos (ya comprimidos). "poster" es la imagen que se ve antes de darle play.

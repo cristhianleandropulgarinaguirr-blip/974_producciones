@@ -32,7 +32,7 @@ export const HeroVideo: React.FC = () => {
           974<span className="text-[#00D2FF]">PRODUCC</span><span className="text-[#E5A93C]">IONES</span>
         </h1>
         <p className="font-poppins text-base sm:text-lg text-white max-w-3xl mx-auto leading-relaxed">
-          Somos 974, una productora audiovisual colombiana dedicada a transformar la música en universos
+          <strong>SOMOS974</strong>, una productora audiovisual colombiana dedicada a transformar la música en universos
           visuales memorables. Diseñamos la identidad visual completa de tu proyecto para elevar la percepción
           de tu talento y proyectarlo al mundo.
         </p>
