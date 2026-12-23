@@ -1,12 +1,11 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { Play, Pause, Film } from 'lucide-react';
+import { Play, Film } from 'lucide-react';
 import { imagenes, videos } from '../config/imagenes';
 
 // Portada en video. El video va sin sonido para que el navegador permita reproducirlo solo.
 export const HeroVideo: React.FC = () => {
   const videoRef = useRef<HTMLVideoElement>(null);
-  const [reproduciendo, setReproduciendo] = useState(false);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -18,22 +17,13 @@ export const HeroVideo: React.FC = () => {
     // Intenta arrancar de una vez. Si el celular lo bloquea (ahorro de batería
     // o de datos), lo vuelve a intentar con el primer toque en la pantalla.
     const arrancar = () => { video.play().catch(() => {}); };
-    const primerToque = (e: Event) => {
-      // El botón de pausa/reproducir ya maneja su propio toque
-      if ((e.target as Element).closest('[data-boton-video]')) return;
+    const primerToque = () => {
       arrancar();
     };
     arrancar();
     document.addEventListener('pointerup', primerToque, { once: true });
     return () => document.removeEventListener('pointerup', primerToque);
   }, []);
-
-  const alternar = () => {
-    const video = videoRef.current;
-    if (!video) return;
-    if (video.paused) video.play().catch(() => {});
-    else video.pause();
-  };
 
   return (
     <div className="relative min-h-svh flex items-center justify-center overflow-hidden bg-black">
@@ -43,8 +33,6 @@ export const HeroVideo: React.FC = () => {
         src={videos.portada.src}
         poster={videos.portada.poster}
         autoPlay muted loop playsInline preload="auto" aria-hidden="true"
-        onPlay={() => setReproduciendo(true)}
-        onPause={() => setReproduciendo(false)}
       />
       {/* Capa oscura: garantiza que las letras se lean sobre cualquier toma */}
       <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/25 to-[#07090D]" />
@@ -72,15 +60,6 @@ export const HeroVideo: React.FC = () => {
         </div>
       </div>
 
-      <button
-        type="button"
-        data-boton-video
-        onClick={alternar}
-        className="absolute bottom-4 left-4 z-10 px-4 py-2.5 rounded-full bg-black/70 border border-white/20 text-white text-xs font-mono flex items-center gap-2"
-      >
-        {reproduciendo ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
-        {reproduciendo ? 'Pausar video' : 'Ver video'}
-      </button>
     </div>
   );
 };
