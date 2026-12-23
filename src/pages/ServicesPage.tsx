@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronRight, ArrowRight, Video, Camera, Sparkles } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
 import { ServicesSection } from '../components/ServicesSection';
 
 export const ServicesPage: React.FC = () => {

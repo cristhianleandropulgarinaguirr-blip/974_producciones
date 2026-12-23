@@ -1,4 +1,3 @@
-import React from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { BackgroundWrapper } from './components/BackgroundWrapper';
 import { Header } from './components/Header';

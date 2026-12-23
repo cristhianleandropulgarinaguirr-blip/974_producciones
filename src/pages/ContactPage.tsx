@@ -1,7 +1,7 @@
 import { enlaceWhatsApp } from '../config/sitio';
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronRight, ArrowRight, ShieldCheck, PhoneCall, Sparkles } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
 import { ContactSection } from '../components/ContactSection';
 
 export const ContactPage: React.FC = () => {

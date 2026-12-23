@@ -16,7 +16,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp }) => {
     if (onOpenWhatsApp) {
       onOpenWhatsApp();
     } else {
-      window.open(enlaceWhatsApp(), '_blank');
+      window.open(enlaceWhatsApp(), '_blank', 'noopener,noreferrer');
     }
   };
 

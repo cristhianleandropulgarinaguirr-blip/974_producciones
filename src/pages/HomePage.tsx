@@ -4,7 +4,7 @@ import { enlaceWhatsApp } from '../config/sitio';
 
 export const HomePage: React.FC = () => {
   const handleOpenWhatsApp = () => {
-    window.open(enlaceWhatsApp(), '_blank');
+    window.open(enlaceWhatsApp(), '_blank', 'noopener,noreferrer');
   };
 
   return (
