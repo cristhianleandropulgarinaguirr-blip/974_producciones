@@ -39,7 +39,7 @@ export const HeroVideo: React.FC = () => {
     <div className="relative min-h-svh flex items-center justify-center overflow-hidden bg-black">
       <video
         ref={videoRef}
-        className="absolute inset-0 w-full h-full object-cover"
+        className="absolute inset-0 w-full h-full object-cover brightness-125"
         src={videos.portada.src}
         poster={videos.portada.poster}
         autoPlay muted loop playsInline preload="auto" aria-hidden="true"
@@ -47,9 +47,9 @@ export const HeroVideo: React.FC = () => {
         onPause={() => setReproduciendo(false)}
       />
       {/* Capa oscura: garantiza que las letras se lean sobre cualquier toma */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/65 to-[#07090D]" />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/25 to-[#07090D]" />
 
-      <div className="relative w-full min-w-0 max-w-4xl mx-auto px-4 pt-28 pb-16 text-center space-y-6">
+      <div className="relative w-full min-w-0 max-w-4xl mx-auto px-4 pt-28 pb-16 text-center space-y-6 [text-shadow:0_2px_10px_rgba(0,0,0,0.95)]">
         <img src={imagenes['logo-brand']} alt="Logo de 974 Producciones" className="h-16 sm:h-24 w-auto mx-auto" />
         <p className="font-montserrat text-sm sm:text-base font-semibold text-[#00D2FF]">
           Producción de videos musicales & fotografía profesional para artistas.
