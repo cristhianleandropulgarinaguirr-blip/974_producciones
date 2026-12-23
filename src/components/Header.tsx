@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { imagenes } from '../config/imagenes';
-import { RedesSociales } from './RedesSociales';
 
 export const Header: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -89,7 +88,6 @@ export const Header: React.FC = () => {
           })}
         </nav>
 
-        <RedesSociales className="hidden lg:flex" />
 
         {/* Mobile Hamburger Button */}
         <div className="flex items-center gap-2 md:hidden">
@@ -130,7 +128,6 @@ export const Header: React.FC = () => {
             })}
           </nav>
 
-          <RedesSociales className="mt-6 justify-center" />
         </div>
       )}
     </header>

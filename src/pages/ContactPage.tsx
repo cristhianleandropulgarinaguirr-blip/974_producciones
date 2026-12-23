@@ -3,7 +3,6 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronRight } from 'lucide-react';
 import { ContactSection } from '../components/ContactSection';
-import { RedesSociales } from '../components/RedesSociales';
 
 export const ContactPage: React.FC = () => {
   const handleDirectWhatsApp = (customText?: string) => {
@@ -43,7 +42,6 @@ export const ContactPage: React.FC = () => {
             <p className="font-poppins text-xs text-[#D5DBE5]">
               Publicamos adelantos exclusivos de rodajes, color grading y lanzamientos en Bogotá.
             </p>
-            <RedesSociales className="pt-3 justify-center sm:justify-start" />
           </div>
 
           <div className="flex flex-wrap items-center gap-3 shrink-0">
